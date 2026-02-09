@@ -1,0 +1,3034 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e8]: 房
+        - generic [ref=e9]: 台灣房產投資分析系統
+      - navigation [ref=e10]:
+        - link "物件搜尋" [ref=e11] [cursor=pointer]:
+          - /url: "#"
+        - link "我的收藏 0" [ref=e12] [cursor=pointer]:
+          - /url: "#"
+          - text: 我的收藏
+          - generic [ref=e13]: "0"
+        - link "投資管道" [ref=e14] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=e15]:
+        - button [ref=e16]:
+          - img
+        - button [ref=e17]:
+          - img
+        - button [ref=e18]:
+          - img
+      - button "設定" [ref=e19]:
+        - img
+        - text: 設定
+  - generic [ref=e21]:
+    - complementary [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - generic [ref=e26]:
+            - heading "篩選條件" [level=3] [ref=e3508]:
+              - img [ref=e28]
+              - text: 篩選條件
+            - button "重置" [active] [ref=e31]:
+              - img
+              - text: 重置
+          - generic [ref=e32]:
+            - generic [ref=e33]:
+              - generic [ref=e34]: 快速篩選
+              - generic [ref=e35]:
+                - button "🏠 首購族推薦" [ref=e36] [cursor=pointer]
+                - button "📈 投資高潛力" [ref=e37] [cursor=pointer]
+                - button "💰 低總價物件" [ref=e38] [cursor=pointer]
+                - button "✨ 新屋首選" [ref=e39] [cursor=pointer]
+                - button "🔧 中古翻新" [ref=e40] [cursor=pointer]
+            - generic [ref=e41]:
+              - generic [ref=e42]: 行政區
+              - generic [ref=e43]:
+                - button "桃園區" [ref=e44] [cursor=pointer]
+                - button "中壢區" [ref=e45] [cursor=pointer]
+                - button "平鎮區" [ref=e46] [cursor=pointer]
+                - button "八德區" [ref=e47] [cursor=pointer]
+                - button "楊梅區" [ref=e48] [cursor=pointer]
+                - button "龜山區" [ref=e49] [cursor=pointer]
+                - button "蘆竹區" [ref=e50] [cursor=pointer]
+                - button "龍潭區" [ref=e51] [cursor=pointer]
+                - button "大溪區" [ref=e52] [cursor=pointer]
+                - button "大園區" [ref=e53] [cursor=pointer]
+                - button "觀音區" [ref=e54] [cursor=pointer]
+                - button "新屋區" [ref=e55] [cursor=pointer]
+                - button "復興區" [ref=e56] [cursor=pointer]
+            - generic [ref=e57]:
+              - generic [ref=e58]: 總價 (萬)
+              - generic [ref=e59]:
+                - button "300萬以下" [ref=e60] [cursor=pointer]
+                - button "300-500萬" [ref=e61] [cursor=pointer]
+                - button "500-800萬" [ref=e62] [cursor=pointer]
+                - button "800-1200萬" [ref=e63] [cursor=pointer]
+                - button "1200萬以上" [ref=e64] [cursor=pointer]
+              - generic [ref=e65]:
+                - spinbutton [ref=e66]
+                - generic [ref=e67]: 至
+                - spinbutton [ref=e68]
+                - generic [ref=e69]: 萬
+            - generic [ref=e70]:
+              - generic [ref=e71]: 建坪 (坪)
+              - generic [ref=e72]:
+                - button "10-20坪" [ref=e73] [cursor=pointer]
+                - button "20-30坪" [ref=e74] [cursor=pointer]
+                - button "30-40坪" [ref=e75] [cursor=pointer]
+                - button "40-50坪" [ref=e76] [cursor=pointer]
+                - button "50坪以上" [ref=e77] [cursor=pointer]
+              - generic [ref=e78]:
+                - spinbutton [ref=e79]
+                - generic [ref=e80]: 至
+                - spinbutton [ref=e81]
+                - generic [ref=e82]: 坪
+            - generic [ref=e83]:
+              - generic [ref=e84]: 建物類型
+              - generic [ref=e85]:
+                - button "電梯大樓" [ref=e86] [cursor=pointer]
+                - button "公寓" [ref=e87] [cursor=pointer]
+                - button "透天厝" [ref=e88] [cursor=pointer]
+                - button "別墅" [ref=e89] [cursor=pointer]
+                - button "套房" [ref=e90] [cursor=pointer]
+                - button "華廈" [ref=e91] [cursor=pointer]
+                - button "其他" [ref=e92] [cursor=pointer]
+            - generic [ref=e93]:
+              - generic [ref=e94]: 屋齡 (年)
+              - generic [ref=e95]:
+                - button "0-10年 (新屋)" [ref=e96] [cursor=pointer]
+                - button "11-20年" [ref=e97] [cursor=pointer]
+                - button "21-30年" [ref=e98] [cursor=pointer]
+                - button "31-40年" [ref=e99] [cursor=pointer]
+                - button "40年以上" [ref=e100] [cursor=pointer]
+              - generic [ref=e101]:
+                - spinbutton [ref=e102]
+                - generic [ref=e103]: 至
+                - spinbutton [ref=e104]
+                - generic [ref=e105]: 年
+            - button "進階篩選" [ref=e106]:
+              - text: 進階篩選
+              - img
+            - button "搜尋" [ref=e3509]:
+              - img
+              - text: 搜尋
+        - generic [ref=e108]:
+          - heading "排名方式" [level=3] [ref=e111]:
+            - text: 排名方式
+            - img [ref=e112]
+          - generic [ref=e114]:
+            - generic [ref=e115]:
+              - button "綜合預測" [ref=e116]
+              - button "個別範圍" [ref=e117]
+            - generic [ref=e118]:
+              - text: 綜合預測模式
+              - generic [ref=e119]:
+                - button "統一投資分數(預設) 0.50×diff + 0.25×trend + 0.15×urgency + 0.10×consistency" [ref=e120]:
+                  - generic [ref=e124]: 統一投資分數(預設)
+                  - paragraph [ref=e125]: 0.50×diff + 0.25×trend + 0.15×urgency + 0.10×consistency
+                - button "貝葉斯融合 精度加權融合" [ref=e126]:
+                  - generic [ref=e129]: 貝葉斯融合
+                  - paragraph [ref=e130]: 精度加權融合
+                - button "安全邊際 mean - 1.0×std" [ref=e131]:
+                  - generic [ref=e134]: 安全邊際
+                  - paragraph [ref=e135]: mean - 1.0×std
+                - button "快速成交 urgency × (-diff_pct)" [ref=e136]:
+                  - generic [ref=e139]: 快速成交
+                  - paragraph [ref=e140]: urgency × (-diff_pct)
+                - button "趨勢調整 diff_pct × (1 + local_trend)" [ref=e141]:
+                  - generic [ref=e144]: 趨勢調整
+                  - paragraph [ref=e145]: diff_pct × (1 + local_trend)
+            - group [ref=e147]:
+              - generic "了解更多關於排名方法" [ref=e148] [cursor=pointer]
+    - main [ref=e149]:
+      - generic [ref=e152]:
+        - generic [ref=e153]:
+          - paragraph [ref=e154]: 搜尋結果
+          - paragraph [ref=e155]: "50"
+        - generic [ref=e156]:
+          - paragraph [ref=e157]: 低於行情
+          - paragraph [ref=e158]: "22"
+        - generic [ref=e159]:
+          - paragraph [ref=e160]: 平均價差
+          - paragraph [ref=e161]: "-2.2%"
+      - generic [ref=e162]:
+        - generic [ref=e313]:
+          - generic [ref=e314]:
+            - generic [ref=e315]:
+              - img [ref=e316]
+              - generic [ref=e320]: 19 張照片
+            - button [ref=e321]:
+              - img
+          - generic [ref=e323]:
+            - generic [ref=e324]:
+              - generic [ref=e325]:
+                - generic [ref=e326]: 🔴 119天
+                - generic [ref=e327]: 桃園區
+              - heading "【桃園區】近公園景觀宅 5房2廳" [level=3] [ref=e328]
+            - generic [ref=e329]: "100"
+          - generic [ref=e330]:
+            - generic [ref=e332]:
+              - img [ref=e333]
+              - generic [ref=e336]: "推論地址: 桃園市桃園區中正路151號5樓"
+            - generic [ref=e337]:
+              - generic [ref=e338]: 74.1坪
+              - generic [ref=e339]: ·
+              - generic [ref=e340]: 8年屋齡
+              - generic [ref=e341]: ·
+              - generic [ref=e342]: 5F/15F
+              - generic [ref=e343]: ·
+              - generic [ref=e344]: 5房2廳1衛
+            - generic [ref=e345]:
+              - generic [ref=e346]:
+                - paragraph [ref=e347]: 開價
+                - paragraph [ref=e348]: 3,212萬
+                - paragraph [ref=e349]: 43.3 萬/坪
+              - generic [ref=e350]:
+                - paragraph [ref=e351]: ML預測
+                - paragraph [ref=e352]: 3,545萬
+                - paragraph [ref=e353]: 47.8 萬/坪
+            - generic [ref=e354]:
+              - generic [ref=e355]:
+                - paragraph [ref=e356]: "差價: -333萬 (-9.4%)"
+                - paragraph [ref=e357]: ✓ 低於行情
+              - generic [ref=e358]:
+                - generic [ref=e359]: B
+                - paragraph [ref=e360]: 可信賴
+          - generic [ref=e361]:
+            - button "收藏" [ref=e362]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e363]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e364]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e365]:
+              - img
+              - text: 聯繫
+        - generic [ref=e3166]:
+          - generic [ref=e3167]:
+            - generic [ref=e3168]:
+              - img [ref=e3169]
+              - generic [ref=e3173]: 2 張照片
+            - button [ref=e3174]:
+              - img
+          - generic [ref=e3176]:
+            - generic [ref=e3177]:
+              - generic [ref=e3178]:
+                - generic [ref=e3179]: 🕒 12天
+                - generic [ref=e3180]: 中壢區
+              - heading "【中壢區】全新裝潢屋 4房1廳" [level=3] [ref=e3181]
+            - generic [ref=e3182]: "100"
+          - generic [ref=e3183]:
+            - generic [ref=e3184]:
+              - generic [ref=e3185]:
+                - img [ref=e3186]
+                - generic [ref=e3189]: "推論地址: 桃園市中壢區中正路464號11樓"
+              - generic [ref=e3190]:
+                - img [ref=e3191]
+                - generic [ref=e3195]: "推論社區: 世紀花園"
+            - generic [ref=e3196]:
+              - generic [ref=e3197]: 46.0坪
+              - generic [ref=e3198]: ·
+              - generic [ref=e3199]: 3年屋齡
+              - generic [ref=e3200]: ·
+              - generic [ref=e3201]: 11F/22F
+              - generic [ref=e3202]: ·
+              - generic [ref=e3203]: 4房1廳1衛
+            - generic [ref=e3204]:
+              - generic [ref=e3205]:
+                - paragraph [ref=e3206]: 開價
+                - paragraph [ref=e3207]: 1,564萬
+                - paragraph [ref=e3208]: 34.0 萬/坪
+              - generic [ref=e3209]:
+                - paragraph [ref=e3210]: ML預測
+                - paragraph [ref=e3211]: 1,472萬
+                - paragraph [ref=e3212]: 32.0 萬/坪
+            - generic [ref=e3213]:
+              - generic [ref=e3214]:
+                - paragraph [ref=e3215]: "差價: +92萬 (+6.3%)"
+                - paragraph [ref=e3216]: 高於行情
+              - generic [ref=e3217]:
+                - generic [ref=e3218]: C
+                - paragraph [ref=e3219]: 參考用
+          - generic [ref=e3220]:
+            - button "收藏" [ref=e3221]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e3222]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e3223]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e3224]:
+              - img
+              - text: 聯繫
+        - generic [ref=e3510]:
+          - generic [ref=e3511]:
+            - generic [ref=e3512]:
+              - img [ref=e3513]
+              - generic [ref=e3517]: 10 張照片
+            - button [ref=e3518]:
+              - img
+          - generic [ref=e3520]:
+            - generic [ref=e3521]:
+              - generic [ref=e3522]:
+                - generic [ref=e3523]: ⚠️ 61天
+                - generic [ref=e3524]: 大園區
+              - heading "【大園區】商圈核心地段 3房2廳" [level=3] [ref=e3525]
+            - generic [ref=e3526]: "98"
+          - generic [ref=e3527]:
+            - generic [ref=e3528]:
+              - generic [ref=e3529]:
+                - img [ref=e3530]
+                - generic [ref=e3533]: "推論地址: 桃園市大園區中正路347號1樓"
+              - generic [ref=e3534]:
+                - img [ref=e3535]
+                - generic [ref=e3539]: "推論社區: 遠雄大廈"
+            - generic [ref=e3540]:
+              - generic [ref=e3541]: 44.6坪
+              - generic [ref=e3542]: ·
+              - generic [ref=e3543]: 17年屋齡
+              - generic [ref=e3544]: ·
+              - generic [ref=e3545]: 1F/9F
+              - generic [ref=e3546]: ·
+              - generic [ref=e3547]: 3房2廳2衛
+            - generic [ref=e3548]:
+              - generic [ref=e3549]:
+                - paragraph [ref=e3550]: 開價
+                - paragraph [ref=e3551]: 2,172萬
+                - paragraph [ref=e3552]: 48.7 萬/坪
+              - generic [ref=e3553]:
+                - paragraph [ref=e3554]: ML預測
+                - paragraph [ref=e3555]: 2,345萬
+                - paragraph [ref=e3556]: 52.5 萬/坪
+            - generic [ref=e3557]:
+              - generic [ref=e3558]:
+                - paragraph [ref=e3559]: "差價: -173萬 (-7.4%)"
+                - paragraph [ref=e3560]: ✓ 低於行情
+              - generic [ref=e3561]:
+                - generic [ref=e3562]: B
+                - paragraph [ref=e3563]: 可信賴
+          - generic [ref=e3564]:
+            - button "收藏" [ref=e3565]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e3566]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e3567]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e3568]:
+              - img
+              - text: 聯繫
+        - generic [ref=e3569]:
+          - generic [ref=e3570]:
+            - generic [ref=e3571]:
+              - img [ref=e3572]
+              - generic [ref=e3576]: 14 張照片
+            - button [ref=e3577]:
+              - img
+          - generic [ref=e3579]:
+            - generic [ref=e3580]:
+              - generic [ref=e3581]:
+                - generic [ref=e3582]: ⚠️ 71天
+                - generic [ref=e3583]: 龍潭區
+              - heading "【龍潭區】商圈核心地段 2房2廳" [level=3] [ref=e3584]
+            - generic [ref=e3585]: "96"
+          - generic [ref=e3586]:
+            - generic [ref=e3587]:
+              - generic [ref=e3588]:
+                - img [ref=e3589]
+                - generic [ref=e3592]: "推論地址: 桃園市龍潭區中正路33號16樓"
+              - generic [ref=e3593]:
+                - img [ref=e3594]
+                - generic [ref=e3598]: "推論社區: 長虹花園"
+            - generic [ref=e3599]:
+              - generic [ref=e3600]: 34.1坪
+              - generic [ref=e3601]: ·
+              - generic [ref=e3602]: 2年屋齡
+              - generic [ref=e3603]: ·
+              - generic [ref=e3604]: 16F/20F
+              - generic [ref=e3605]: ·
+              - generic [ref=e3606]: 2房2廳2衛
+            - generic [ref=e3607]:
+              - generic [ref=e3608]:
+                - paragraph [ref=e3609]: 開價
+                - paragraph [ref=e3610]: 893萬
+                - paragraph [ref=e3611]: 26.2 萬/坪
+              - generic [ref=e3612]:
+                - paragraph [ref=e3613]: ML預測
+                - paragraph [ref=e3614]: 863萬
+                - paragraph [ref=e3615]: 25.3 萬/坪
+            - generic [ref=e3616]:
+              - generic [ref=e3617]:
+                - paragraph [ref=e3618]: "差價: +30萬 (+3.5%)"
+                - paragraph [ref=e3619]: 符合行情
+              - generic [ref=e3620]:
+                - generic [ref=e3621]: B
+                - paragraph [ref=e3622]: 可信賴
+          - generic [ref=e3623]:
+            - button "收藏" [ref=e3624]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e3625]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e3626]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e3627]:
+              - img
+              - text: 聯繫
+        - generic [ref=e3628]:
+          - generic [ref=e3629]:
+            - generic [ref=e3630]:
+              - img [ref=e3631]
+              - generic [ref=e3635]: 20 張照片
+            - button [ref=e3636]:
+              - img
+          - generic [ref=e3638]:
+            - generic [ref=e3639]:
+              - generic [ref=e3640]:
+                - generic [ref=e3641]: 🆕 2天
+                - generic [ref=e3642]: 大園區
+              - heading "【大園區】精裝修3房近捷運 4房2廳" [level=3] [ref=e3643]
+            - generic [ref=e3644]: "94"
+          - generic [ref=e3645]:
+            - generic [ref=e3647]:
+              - img [ref=e3648]
+              - generic [ref=e3651]: "推論地址: 桃園市大園區中正路243號12樓"
+            - generic [ref=e3652]:
+              - generic [ref=e3653]: 46.4坪
+              - generic [ref=e3654]: ·
+              - generic [ref=e3655]: 6年屋齡
+              - generic [ref=e3656]: ·
+              - generic [ref=e3657]: 12F/24F
+              - generic [ref=e3658]: ·
+              - generic [ref=e3659]: 4房2廳2衛
+            - generic [ref=e3660]:
+              - generic [ref=e3661]:
+                - paragraph [ref=e3662]: 開價
+                - paragraph [ref=e3663]: 2,145萬
+                - paragraph [ref=e3664]: 46.2 萬/坪
+              - generic [ref=e3665]:
+                - paragraph [ref=e3666]: ML預測
+                - paragraph [ref=e3667]: 1,948萬
+                - paragraph [ref=e3668]: 41.9 萬/坪
+            - generic [ref=e3669]:
+              - generic [ref=e3670]:
+                - paragraph [ref=e3671]: "差價: +197萬 (+10.1%)"
+                - paragraph [ref=e3672]: 高於行情
+              - generic [ref=e3673]:
+                - generic [ref=e3674]: B
+                - paragraph [ref=e3675]: 可信賴
+          - generic [ref=e3676]:
+            - button "收藏" [ref=e3677]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e3678]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e3679]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e3680]:
+              - img
+              - text: 聯繫
+        - generic [ref=e3681]:
+          - generic [ref=e3682]:
+            - generic [ref=e3683]:
+              - img [ref=e3684]
+              - generic [ref=e3688]: 9 張照片
+            - button [ref=e3689]:
+              - img
+          - generic [ref=e3691]:
+            - generic [ref=e3692]:
+              - generic [ref=e3693]:
+                - generic [ref=e3694]: ⚠️ 60天
+                - generic [ref=e3695]: 楊梅區
+              - heading "【楊梅區】精裝修3房近捷運 3房1廳" [level=3] [ref=e3696]
+            - generic [ref=e3697]: "93"
+          - generic [ref=e3698]:
+            - generic [ref=e3699]:
+              - generic [ref=e3700]:
+                - img [ref=e3701]
+                - generic [ref=e3704]: "推論地址: 桃園市楊梅區中正路63號4樓"
+              - generic [ref=e3705]:
+                - img [ref=e3706]
+                - generic [ref=e3710]: "推論社區: 遠雄大廈"
+            - generic [ref=e3711]:
+              - generic [ref=e3712]: 68.9坪
+              - generic [ref=e3713]: ·
+              - generic [ref=e3714]: 28年屋齡
+              - generic [ref=e3715]: ·
+              - generic [ref=e3716]: 4F/9F
+              - generic [ref=e3717]: ·
+              - generic [ref=e3718]: 3房1廳3衛
+            - generic [ref=e3719]:
+              - generic [ref=e3720]:
+                - paragraph [ref=e3721]: 開價
+                - paragraph [ref=e3722]: 1,966萬
+                - paragraph [ref=e3723]: 28.5 萬/坪
+              - generic [ref=e3724]:
+                - paragraph [ref=e3725]: ML預測
+                - paragraph [ref=e3726]: 2,026萬
+                - paragraph [ref=e3727]: 29.4 萬/坪
+            - generic [ref=e3728]:
+              - generic [ref=e3729]:
+                - paragraph [ref=e3730]: "差價: -60萬 (-3.0%)"
+                - paragraph [ref=e3731]: 符合行情
+              - generic [ref=e3732]:
+                - generic [ref=e3733]: C
+                - paragraph [ref=e3734]: 參考用
+          - generic [ref=e3735]:
+            - button "收藏" [ref=e3736]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e3737]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e3738]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e3739]:
+              - img
+              - text: 聯繫
+        - generic [ref=e3740]:
+          - generic [ref=e3741]:
+            - generic [ref=e3742]:
+              - img [ref=e3743]
+              - generic [ref=e3747]: 8 張照片
+            - button [ref=e3748]:
+              - img
+          - generic [ref=e3750]:
+            - generic [ref=e3751]:
+              - generic [ref=e3752]:
+                - generic [ref=e3753]: 🔴 100天
+                - generic [ref=e3754]: 楊梅區
+              - heading "【楊梅區】水岸第一排 3房2廳" [level=3] [ref=e3755]
+            - generic [ref=e3756]: "92"
+          - generic [ref=e3757]:
+            - generic [ref=e3758]:
+              - generic [ref=e3759]:
+                - img [ref=e3760]
+                - generic [ref=e3763]: "推論地址: 桃園市楊梅區中正路498號3樓"
+              - generic [ref=e3764]:
+                - img [ref=e3765]
+                - generic [ref=e3769]: "推論社區: 世紀首府"
+            - generic [ref=e3770]:
+              - generic [ref=e3771]: 21.0坪
+              - generic [ref=e3772]: ·
+              - generic [ref=e3773]: 2年屋齡
+              - generic [ref=e3774]: ·
+              - generic [ref=e3775]: 3F/5F
+              - generic [ref=e3776]: ·
+              - generic [ref=e3777]: 3房2廳3衛
+            - generic [ref=e3778]:
+              - generic [ref=e3779]:
+                - paragraph [ref=e3780]: 開價
+                - paragraph [ref=e3781]: 625萬
+                - paragraph [ref=e3782]: 29.8 萬/坪
+              - generic [ref=e3783]:
+                - paragraph [ref=e3784]: ML預測
+                - paragraph [ref=e3785]: 604萬
+                - paragraph [ref=e3786]: 28.8 萬/坪
+            - generic [ref=e3787]:
+              - generic [ref=e3788]:
+                - paragraph [ref=e3789]: "差價: +21萬 (+3.5%)"
+                - paragraph [ref=e3790]: 符合行情
+              - generic [ref=e3791]:
+                - generic [ref=e3792]: C
+                - paragraph [ref=e3793]: 參考用
+          - generic [ref=e3794]:
+            - button "收藏" [ref=e3795]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e3796]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e3797]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e3798]:
+              - img
+              - text: 聯繫
+        - generic [ref=e3799]:
+          - generic [ref=e3800]:
+            - generic [ref=e3801]:
+              - img [ref=e3802]
+              - generic [ref=e3806]: 17 張照片
+            - button [ref=e3807]:
+              - img
+          - generic [ref=e3809]:
+            - generic [ref=e3810]:
+              - generic [ref=e3811]:
+                - generic [ref=e3812]: 🔴 101天
+                - generic [ref=e3813]: 觀音區
+              - heading "【觀音區】商圈核心地段 3房2廳" [level=3] [ref=e3814]
+            - generic [ref=e3815]: "90"
+          - generic [ref=e3816]:
+            - generic [ref=e3818]:
+              - img [ref=e3819]
+              - generic [ref=e3822]: "推論地址: 桃園市觀音區中正路305號1樓"
+            - generic [ref=e3823]:
+              - generic [ref=e3824]: 51.2坪
+              - generic [ref=e3825]: ·
+              - generic [ref=e3826]: 11年屋齡
+              - generic [ref=e3827]: ·
+              - generic [ref=e3828]: 1F/23F
+              - generic [ref=e3829]: ·
+              - generic [ref=e3830]: 3房2廳2衛
+            - generic [ref=e3831]:
+              - generic [ref=e3832]:
+                - paragraph [ref=e3833]: 開價
+                - paragraph [ref=e3834]: 2,462萬
+                - paragraph [ref=e3835]: 48.1 萬/坪
+              - generic [ref=e3836]:
+                - paragraph [ref=e3837]: ML預測
+                - paragraph [ref=e3838]: 2,223萬
+                - paragraph [ref=e3839]: 43.4 萬/坪
+            - generic [ref=e3840]:
+              - generic [ref=e3841]:
+                - paragraph [ref=e3842]: "差價: +239萬 (+10.8%)"
+                - paragraph [ref=e3843]: 高於行情
+              - generic [ref=e3844]:
+                - generic [ref=e3845]: A
+                - paragraph [ref=e3846]: 高信心
+          - generic [ref=e3847]:
+            - button "收藏" [ref=e3848]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e3849]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e3850]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e3851]:
+              - img
+              - text: 聯繫
+        - generic [ref=e3852]:
+          - generic [ref=e3853]:
+            - generic [ref=e3854]:
+              - img [ref=e3855]
+              - generic [ref=e3859]: 16 張照片
+            - button [ref=e3860]:
+              - img
+          - generic [ref=e3862]:
+            - generic [ref=e3863]:
+              - generic [ref=e3864]:
+                - generic [ref=e3865]: 🕒 26天
+                - generic [ref=e3866]: 大溪區
+              - heading "【大溪區】全新裝潢屋 2房1廳" [level=3] [ref=e3867]
+            - generic [ref=e3868]: "87"
+          - generic [ref=e3869]:
+            - generic [ref=e3870]:
+              - generic [ref=e3871]:
+                - img [ref=e3872]
+                - generic [ref=e3875]: "推論地址: 桃園市大溪區中正路68號8樓"
+              - generic [ref=e3876]:
+                - img [ref=e3877]
+                - generic [ref=e3881]: "推論社區: 遠雄花園"
+            - generic [ref=e3882]:
+              - generic [ref=e3883]: 49.2坪
+              - generic [ref=e3884]: ·
+              - generic [ref=e3885]: 23年屋齡
+              - generic [ref=e3886]: ·
+              - generic [ref=e3887]: 8F/9F
+              - generic [ref=e3888]: ·
+              - generic [ref=e3889]: 2房1廳1衛
+            - generic [ref=e3890]:
+              - generic [ref=e3891]:
+                - paragraph [ref=e3892]: 開價
+                - paragraph [ref=e3893]: 1,715萬
+                - paragraph [ref=e3894]: 34.9 萬/坪
+              - generic [ref=e3895]:
+                - paragraph [ref=e3896]: ML預測
+                - paragraph [ref=e3897]: 1,635萬
+                - paragraph [ref=e3898]: 33.3 萬/坪
+            - generic [ref=e3899]:
+              - generic [ref=e3900]:
+                - paragraph [ref=e3901]: "差價: +80萬 (+4.9%)"
+                - paragraph [ref=e3902]: 符合行情
+              - generic [ref=e3903]:
+                - generic [ref=e3904]: A
+                - paragraph [ref=e3905]: 高信心
+          - generic [ref=e3906]:
+            - button "收藏" [ref=e3907]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e3908]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e3909]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e3910]:
+              - img
+              - text: 聯繫
+        - generic [ref=e826]:
+          - generic [ref=e827]:
+            - generic [ref=e828]:
+              - img [ref=e829]
+              - generic [ref=e833]: 12 張照片
+            - button [ref=e834]:
+              - img
+          - generic [ref=e836]:
+            - generic [ref=e837]:
+              - generic [ref=e838]:
+                - generic [ref=e839]: 🔴 96天
+                - generic [ref=e840]: 桃園區
+              - heading "【桃園區】商圈核心地段 3房2廳" [level=3] [ref=e841]
+            - generic [ref=e842]: "87"
+          - generic [ref=e843]:
+            - generic [ref=e844]:
+              - generic [ref=e845]:
+                - img [ref=e846]
+                - generic [ref=e849]: "推論地址: 桃園市桃園區中正路393號11樓"
+              - generic [ref=e850]:
+                - img [ref=e851]
+                - generic [ref=e855]: "推論社區: 國泰大廈"
+            - generic [ref=e856]:
+              - generic [ref=e857]: 69.5坪
+              - generic [ref=e858]: ·
+              - generic [ref=e859]: 44年屋齡
+              - generic [ref=e860]: ·
+              - generic [ref=e861]: 11F/12F
+              - generic [ref=e862]: ·
+              - generic [ref=e863]: 3房2廳2衛
+            - generic [ref=e864]:
+              - generic [ref=e865]:
+                - paragraph [ref=e866]: 開價
+                - paragraph [ref=e867]: 1,449萬
+                - paragraph [ref=e868]: 20.9 萬/坪
+              - generic [ref=e869]:
+                - paragraph [ref=e870]: ML預測
+                - paragraph [ref=e871]: 1,656萬
+                - paragraph [ref=e872]: 23.8 萬/坪
+            - generic [ref=e873]:
+              - generic [ref=e874]:
+                - paragraph [ref=e875]: "差價: -207萬 (-12.5%)"
+                - paragraph [ref=e876]: ✓ 低於行情
+              - generic [ref=e877]:
+                - generic [ref=e878]: C
+                - paragraph [ref=e879]: 參考用
+          - generic [ref=e880]:
+            - button "收藏" [ref=e881]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e882]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e883]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e884]:
+              - img
+              - text: 聯繫
+        - generic [ref=e3911]:
+          - generic [ref=e3912]:
+            - generic [ref=e3913]:
+              - img [ref=e3914]
+              - generic [ref=e3918]: 15 張照片
+            - button [ref=e3919]:
+              - img
+          - generic [ref=e3921]:
+            - generic [ref=e3922]:
+              - generic [ref=e3923]:
+                - generic [ref=e3924]: ⚠️ 72天
+                - generic [ref=e3925]: 平鎮區
+              - heading "【平鎮區】水岸第一排 4房1廳" [level=3] [ref=e3926]
+            - generic [ref=e3927]: "86"
+          - generic [ref=e3928]:
+            - generic [ref=e3930]:
+              - img [ref=e3931]
+              - generic [ref=e3934]: "推論地址: 桃園市平鎮區中正路438號4樓"
+            - generic [ref=e3935]:
+              - generic [ref=e3936]: 63.5坪
+              - generic [ref=e3937]: ·
+              - generic [ref=e3938]: 31年屋齡
+              - generic [ref=e3939]: ·
+              - generic [ref=e3940]: 4F/8F
+              - generic [ref=e3941]: ·
+              - generic [ref=e3942]: 4房1廳1衛
+            - generic [ref=e3943]:
+              - generic [ref=e3944]:
+                - paragraph [ref=e3945]: 開價
+                - paragraph [ref=e3946]: 2,488萬
+                - paragraph [ref=e3947]: 39.2 萬/坪
+              - generic [ref=e3948]:
+                - paragraph [ref=e3949]: ML預測
+                - paragraph [ref=e3950]: 2,432萬
+                - paragraph [ref=e3951]: 38.3 萬/坪
+            - generic [ref=e3952]:
+              - generic [ref=e3953]:
+                - paragraph [ref=e3954]: "差價: +56萬 (+2.3%)"
+                - paragraph [ref=e3955]: 符合行情
+              - generic [ref=e3956]:
+                - generic [ref=e3957]: B
+                - paragraph [ref=e3958]: 可信賴
+          - generic [ref=e3959]:
+            - button "收藏" [ref=e3960]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e3961]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e3962]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e3963]:
+              - img
+              - text: 聯繫
+        - generic [ref=e3964]:
+          - generic [ref=e3965]:
+            - generic [ref=e3966]:
+              - img [ref=e3967]
+              - generic [ref=e3971]: 8 張照片
+            - button [ref=e3972]:
+              - img
+          - generic [ref=e3974]:
+            - generic [ref=e3975]:
+              - generic [ref=e3976]:
+                - generic [ref=e3977]: 🕒 22天
+                - generic [ref=e3978]: 觀音區
+              - heading "【觀音區】全新裝潢屋 2房1廳" [level=3] [ref=e3979]
+            - generic [ref=e3980]: "84"
+          - generic [ref=e3981]:
+            - generic [ref=e3982]:
+              - generic [ref=e3983]:
+                - img [ref=e3984]
+                - generic [ref=e3987]: "推論地址: 桃園市觀音區中正路42號9樓"
+              - generic [ref=e3988]:
+                - img [ref=e3989]
+                - generic [ref=e3993]: "推論社區: 國泰天闊"
+            - generic [ref=e3994]:
+              - generic [ref=e3995]: 65.1坪
+              - generic [ref=e3996]: ·
+              - generic [ref=e3997]: 35年屋齡
+              - generic [ref=e3998]: ·
+              - generic [ref=e3999]: 9F/11F
+              - generic [ref=e4000]: ·
+              - generic [ref=e4001]: 2房1廳2衛
+            - generic [ref=e4002]:
+              - generic [ref=e4003]:
+                - paragraph [ref=e4004]: 開價
+                - paragraph [ref=e4005]: 1,392萬
+                - paragraph [ref=e4006]: 21.4 萬/坪
+              - generic [ref=e4007]:
+                - paragraph [ref=e4008]: ML預測
+                - paragraph [ref=e4009]: 1,347萬
+                - paragraph [ref=e4010]: 20.7 萬/坪
+            - generic [ref=e4011]:
+              - generic [ref=e4012]:
+                - paragraph [ref=e4013]: "差價: +45萬 (+3.3%)"
+                - paragraph [ref=e4014]: 符合行情
+              - generic [ref=e4015]:
+                - generic [ref=e4016]: A
+                - paragraph [ref=e4017]: 高信心
+          - generic [ref=e4018]:
+            - button "收藏" [ref=e4019]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e4020]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e4021]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e4022]:
+              - img
+              - text: 聯繫
+        - generic [ref=e4023]:
+          - generic [ref=e4024]:
+            - generic [ref=e4025]:
+              - img [ref=e4026]
+              - generic [ref=e4030]: 7 張照片
+            - button [ref=e4031]:
+              - img
+          - generic [ref=e4033]:
+            - generic [ref=e4034]:
+              - generic [ref=e4035]:
+                - generic [ref=e4036]: ⚠️ 87天
+                - generic [ref=e4037]: 八德區
+              - heading "【八德區】商圈核心地段 1房1廳" [level=3] [ref=e4038]
+            - generic [ref=e4039]: "81"
+          - generic [ref=e4040]:
+            - generic [ref=e4042]:
+              - img [ref=e4043]
+              - generic [ref=e4046]: "推論地址: 桃園市八德區中正路468號12樓"
+            - generic [ref=e4047]:
+              - generic [ref=e4048]: 30.3坪
+              - generic [ref=e4049]: ·
+              - generic [ref=e4050]: 50年屋齡
+              - generic [ref=e4051]: ·
+              - generic [ref=e4052]: 12F/17F
+              - generic [ref=e4053]: ·
+              - generic [ref=e4054]: 1房1廳2衛
+            - generic [ref=e4055]:
+              - generic [ref=e4056]:
+                - paragraph [ref=e4057]: 開價
+                - paragraph [ref=e4058]: 816萬
+                - paragraph [ref=e4059]: 26.9 萬/坪
+              - generic [ref=e4060]:
+                - paragraph [ref=e4061]: ML預測
+                - paragraph [ref=e4062]: 889萬
+                - paragraph [ref=e4063]: 29.3 萬/坪
+            - generic [ref=e4064]:
+              - generic [ref=e4065]:
+                - paragraph [ref=e4066]: "差價: -73萬 (-8.2%)"
+                - paragraph [ref=e4067]: ✓ 低於行情
+              - generic [ref=e4068]:
+                - generic [ref=e4069]: B
+                - paragraph [ref=e4070]: 可信賴
+          - generic [ref=e4071]:
+            - button "收藏" [ref=e4072]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e4073]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e4074]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e4075]:
+              - img
+              - text: 聯繫
+        - generic [ref=e4076]:
+          - generic [ref=e4077]:
+            - generic [ref=e4078]:
+              - img [ref=e4079]
+              - generic [ref=e4083]: 11 張照片
+            - button [ref=e4084]:
+              - img
+          - generic [ref=e4086]:
+            - generic [ref=e4087]:
+              - generic [ref=e4088]:
+                - generic [ref=e4089]: 🕒 28天
+                - generic [ref=e4090]: 蘆竹區
+              - heading "【蘆竹區】學區首選透天 3房2廳" [level=3] [ref=e4091]
+            - generic [ref=e4092]: "81"
+          - generic [ref=e4093]:
+            - generic [ref=e4094]:
+              - generic [ref=e4095]:
+                - img [ref=e4096]
+                - generic [ref=e4099]: "推論地址: 桃園市蘆竹區中正路306號4樓"
+              - generic [ref=e4100]:
+                - img [ref=e4101]
+                - generic [ref=e4105]: "推論社區: 世紀花園"
+            - generic [ref=e4106]:
+              - generic [ref=e4107]: 20.3坪
+              - generic [ref=e4108]: ·
+              - generic [ref=e4109]: 13年屋齡
+              - generic [ref=e4110]: ·
+              - generic [ref=e4111]: 4F/6F
+              - generic [ref=e4112]: ·
+              - generic [ref=e4113]: 3房2廳2衛
+            - generic [ref=e4114]:
+              - generic [ref=e4115]:
+                - paragraph [ref=e4116]: 開價
+                - paragraph [ref=e4117]: 610萬
+                - paragraph [ref=e4118]: 30.0 萬/坪
+              - generic [ref=e4119]:
+                - paragraph [ref=e4120]: ML預測
+                - paragraph [ref=e4121]: 646萬
+                - paragraph [ref=e4122]: 31.8 萬/坪
+            - generic [ref=e4123]:
+              - generic [ref=e4124]:
+                - paragraph [ref=e4125]: "差價: -36萬 (-5.6%)"
+                - paragraph [ref=e4126]: ✓ 低於行情
+              - generic [ref=e4127]:
+                - generic [ref=e4128]: A
+                - paragraph [ref=e4129]: 高信心
+          - generic [ref=e4130]:
+            - button "收藏" [ref=e4131]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e4132]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e4133]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e4134]:
+              - img
+              - text: 聯繫
+        - generic [ref=e4135]:
+          - generic [ref=e4136]:
+            - img [ref=e4138]
+            - button [ref=e4141]:
+              - img
+          - generic [ref=e4143]:
+            - generic [ref=e4144]:
+              - generic [ref=e4145]:
+                - generic [ref=e4146]: 🔴 117天
+                - generic [ref=e4147]: 觀音區
+              - heading "【觀音區】水岸第一排 2房1廳" [level=3] [ref=e4148]
+            - generic [ref=e4149]: "79"
+          - generic [ref=e4150]:
+            - generic [ref=e4152]:
+              - img [ref=e4153]
+              - generic [ref=e4156]: "推論地址: 桃園市觀音區中正路33號1樓"
+            - generic [ref=e4157]:
+              - generic [ref=e4158]: 27.1坪
+              - generic [ref=e4159]: ·
+              - generic [ref=e4160]: 12年屋齡
+              - generic [ref=e4161]: ·
+              - generic [ref=e4162]: 1F/25F
+              - generic [ref=e4163]: ·
+              - generic [ref=e4164]: 2房1廳3衛
+            - generic [ref=e4165]:
+              - generic [ref=e4166]:
+                - paragraph [ref=e4167]: 開價
+                - paragraph [ref=e4168]: 1,099萬
+                - paragraph [ref=e4169]: 40.6 萬/坪
+              - generic [ref=e4170]:
+                - paragraph [ref=e4171]: ML預測
+                - paragraph [ref=e4172]: 1,200萬
+                - paragraph [ref=e4173]: 44.3 萬/坪
+            - generic [ref=e4174]:
+              - generic [ref=e4175]:
+                - paragraph [ref=e4176]: "差價: -101萬 (-8.4%)"
+                - paragraph [ref=e4177]: ✓ 低於行情
+              - generic [ref=e4178]:
+                - generic [ref=e4179]: B
+                - paragraph [ref=e4180]: 可信賴
+          - generic [ref=e4181]:
+            - button "收藏" [ref=e4182]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e4183]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e4184]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e4185]:
+              - img
+              - text: 聯繫
+        - generic [ref=e4186]:
+          - generic [ref=e4187]:
+            - generic [ref=e4188]:
+              - img [ref=e4189]
+              - generic [ref=e4193]: 9 張照片
+            - button [ref=e4194]:
+              - img
+          - generic [ref=e4196]:
+            - generic [ref=e4197]:
+              - generic [ref=e4198]:
+                - generic [ref=e4199]: 🔴 114天
+                - generic [ref=e4200]: 大溪區
+              - heading "【大溪區】水岸第一排 1房2廳" [level=3] [ref=e4201]
+            - generic [ref=e4202]: "78"
+          - generic [ref=e4203]:
+            - generic [ref=e4204]:
+              - generic [ref=e4205]:
+                - img [ref=e4206]
+                - generic [ref=e4209]: "推論地址: 桃園市大溪區中正路451號7樓"
+              - generic [ref=e4210]:
+                - img [ref=e4211]
+                - generic [ref=e4215]: "推論社區: 國泰大廈"
+            - generic [ref=e4216]:
+              - generic [ref=e4217]: 75.5坪
+              - generic [ref=e4218]: ·
+              - generic [ref=e4219]: 39年屋齡
+              - generic [ref=e4220]: ·
+              - generic [ref=e4221]: 7F/14F
+              - generic [ref=e4222]: ·
+              - generic [ref=e4223]: 1房2廳2衛
+            - generic [ref=e4224]:
+              - generic [ref=e4225]:
+                - paragraph [ref=e4226]: 開價
+                - paragraph [ref=e4227]: 2,082萬
+                - paragraph [ref=e4228]: 27.6 萬/坪
+              - generic [ref=e4229]:
+                - paragraph [ref=e4230]: ML預測
+                - paragraph [ref=e4231]: 2,368萬
+                - paragraph [ref=e4232]: 31.4 萬/坪
+            - generic [ref=e4233]:
+              - generic [ref=e4234]:
+                - paragraph [ref=e4235]: "差價: -286萬 (-12.1%)"
+                - paragraph [ref=e4236]: ✓ 低於行情
+              - generic [ref=e4237]:
+                - generic [ref=e4238]: A
+                - paragraph [ref=e4239]: 高信心
+          - generic [ref=e4240]:
+            - button "收藏" [ref=e4241]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e4242]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e4243]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e4244]:
+              - img
+              - text: 聯繫
+        - generic [ref=e4245]:
+          - generic [ref=e4246]:
+            - generic [ref=e4247]:
+              - img [ref=e4248]
+              - generic [ref=e4252]: 9 張照片
+            - button [ref=e4253]:
+              - img
+          - generic [ref=e4255]:
+            - generic [ref=e4256]:
+              - generic [ref=e4257]:
+                - generic [ref=e4258]: ⏰ 36天
+                - generic [ref=e4259]: 楊梅區
+              - heading "【楊梅區】水岸第一排 4房1廳" [level=3] [ref=e4260]
+            - generic [ref=e4261]: "78"
+          - generic [ref=e4262]:
+            - generic [ref=e4264]:
+              - img [ref=e4265]
+              - generic [ref=e4268]: "推論地址: 桃園市楊梅區中正路358號8樓"
+            - generic [ref=e4269]:
+              - generic [ref=e4270]: 38.5坪
+              - generic [ref=e4271]: ·
+              - generic [ref=e4272]: 21年屋齡
+              - generic [ref=e4273]: ·
+              - generic [ref=e4274]: 8F/10F
+              - generic [ref=e4275]: ·
+              - generic [ref=e4276]: 4房1廳2衛
+            - generic [ref=e4277]:
+              - generic [ref=e4278]:
+                - paragraph [ref=e4279]: 開價
+                - paragraph [ref=e4280]: 1,149萬
+                - paragraph [ref=e4281]: 29.9 萬/坪
+              - generic [ref=e4282]:
+                - paragraph [ref=e4283]: ML預測
+                - paragraph [ref=e4284]: 1,266萬
+                - paragraph [ref=e4285]: 32.9 萬/坪
+            - generic [ref=e4286]:
+              - generic [ref=e4287]:
+                - paragraph [ref=e4288]: "差價: -117萬 (-9.2%)"
+                - paragraph [ref=e4289]: ✓ 低於行情
+              - generic [ref=e4290]:
+                - generic [ref=e4291]: A
+                - paragraph [ref=e4292]: 高信心
+          - generic [ref=e4293]:
+            - button "收藏" [ref=e4294]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e4295]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e4296]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e4297]:
+              - img
+              - text: 聯繫
+        - generic [ref=e4298]:
+          - generic [ref=e4299]:
+            - generic [ref=e4300]:
+              - img [ref=e4301]
+              - generic [ref=e4305]: 8 張照片
+            - button [ref=e4306]:
+              - img
+          - generic [ref=e4308]:
+            - generic [ref=e4309]:
+              - generic [ref=e4310]:
+                - generic [ref=e4311]: ⏰ 40天
+                - generic [ref=e4312]: 八德區
+              - heading "【八德區】全新裝潢屋 4房2廳" [level=3] [ref=e4313]
+            - generic [ref=e4314]: "74"
+          - generic [ref=e4315]:
+            - generic [ref=e4316]:
+              - generic [ref=e4317]:
+                - img [ref=e4318]
+                - generic [ref=e4321]: "推論地址: 桃園市八德區中正路403號2樓"
+              - generic [ref=e4322]:
+                - img [ref=e4323]
+                - generic [ref=e4327]: "推論社區: 長虹天闊"
+            - generic [ref=e4328]:
+              - generic [ref=e4329]: 79.7坪
+              - generic [ref=e4330]: ·
+              - generic [ref=e4331]: 4年屋齡
+              - generic [ref=e4332]: ·
+              - generic [ref=e4333]: 2F/7F
+              - generic [ref=e4334]: ·
+              - generic [ref=e4335]: 4房2廳2衛
+            - generic [ref=e4336]:
+              - generic [ref=e4337]:
+                - paragraph [ref=e4338]: 開價
+                - paragraph [ref=e4339]: 4,067萬
+                - paragraph [ref=e4340]: 51.0 萬/坪
+              - generic [ref=e4341]:
+                - paragraph [ref=e4342]: ML預測
+                - paragraph [ref=e4343]: 4,137萬
+                - paragraph [ref=e4344]: 51.9 萬/坪
+            - generic [ref=e4345]:
+              - generic [ref=e4346]:
+                - paragraph [ref=e4347]: "差價: -70萬 (-1.7%)"
+                - paragraph [ref=e4348]: 符合行情
+              - generic [ref=e4349]:
+                - generic [ref=e4350]: B
+                - paragraph [ref=e4351]: 可信賴
+          - generic [ref=e4352]:
+            - button "收藏" [ref=e4353]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e4354]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e4355]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e4356]:
+              - img
+              - text: 聯繫
+        - generic [ref=e4357]:
+          - generic [ref=e4358]:
+            - generic [ref=e4359]:
+              - img [ref=e4360]
+              - generic [ref=e4364]: 15 張照片
+            - button [ref=e4365]:
+              - img
+          - generic [ref=e4367]:
+            - generic [ref=e4368]:
+              - generic [ref=e4369]:
+                - generic [ref=e4370]: ⏰ 52天
+                - generic [ref=e4371]: 龍潭區
+              - heading "【龍潭區】水岸第一排 4房1廳" [level=3] [ref=e4372]
+            - generic [ref=e4373]: "73"
+          - generic [ref=e4374]:
+            - generic [ref=e4375]:
+              - generic [ref=e4376]:
+                - img [ref=e4377]
+                - generic [ref=e4380]: "推論地址: 桃園市龍潭區中正路283號13樓"
+              - generic [ref=e4381]:
+                - img [ref=e4382]
+                - generic [ref=e4386]: "推論社區: 國泰天闊"
+            - generic [ref=e4387]:
+              - generic [ref=e4388]: 32.2坪
+              - generic [ref=e4389]: ·
+              - generic [ref=e4390]: 2年屋齡
+              - generic [ref=e4391]: ·
+              - generic [ref=e4392]: 13F/15F
+              - generic [ref=e4393]: ·
+              - generic [ref=e4394]: 4房1廳3衛
+            - generic [ref=e4395]:
+              - generic [ref=e4396]:
+                - paragraph [ref=e4397]: 開價
+                - paragraph [ref=e4398]: 1,168萬
+                - paragraph [ref=e4399]: 36.3 萬/坪
+              - generic [ref=e4400]:
+                - paragraph [ref=e4401]: ML預測
+                - paragraph [ref=e4402]: 1,279萬
+                - paragraph [ref=e4403]: 39.7 萬/坪
+            - generic [ref=e4404]:
+              - generic [ref=e4405]:
+                - paragraph [ref=e4406]: "差價: -111萬 (-8.7%)"
+                - paragraph [ref=e4407]: ✓ 低於行情
+              - generic [ref=e4408]:
+                - generic [ref=e4409]: A
+                - paragraph [ref=e4410]: 高信心
+          - generic [ref=e4411]:
+            - button "收藏" [ref=e4412]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e4413]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e4414]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e4415]:
+              - img
+              - text: 聯繫
+        - generic [ref=e3225]:
+          - generic [ref=e3226]:
+            - generic [ref=e3227]:
+              - img [ref=e3228]
+              - generic [ref=e3232]: 15 張照片
+            - button [ref=e3233]:
+              - img
+          - generic [ref=e3235]:
+            - generic [ref=e3236]:
+              - generic [ref=e3237]:
+                - generic [ref=e3238]: ⚠️ 75天
+                - generic [ref=e3239]: 中壢區
+              - heading "【中壢區】商圈核心地段 5房2廳" [level=3] [ref=e3240]
+            - generic [ref=e3241]: "70"
+          - generic [ref=e3242]:
+            - generic [ref=e3243]:
+              - generic [ref=e3244]:
+                - img [ref=e3245]
+                - generic [ref=e3248]: "推論地址: 桃園市中壢區中正路295號2樓"
+              - generic [ref=e3249]:
+                - img [ref=e3250]
+                - generic [ref=e3254]: "推論社區: 國泰大廈"
+            - generic [ref=e3255]:
+              - generic [ref=e3256]: 20.7坪
+              - generic [ref=e3257]: ·
+              - generic [ref=e3258]: 50年屋齡
+              - generic [ref=e3259]: ·
+              - generic [ref=e3260]: 2F/6F
+              - generic [ref=e3261]: ·
+              - generic [ref=e3262]: 5房2廳2衛
+            - generic [ref=e3263]:
+              - generic [ref=e3264]:
+                - paragraph [ref=e3265]: 開價
+                - paragraph [ref=e3266]: 724萬
+                - paragraph [ref=e3267]: 34.9 萬/坪
+              - generic [ref=e3268]:
+                - paragraph [ref=e3269]: ML預測
+                - paragraph [ref=e3270]: 715萬
+                - paragraph [ref=e3271]: 34.5 萬/坪
+            - generic [ref=e3272]:
+              - generic [ref=e3273]:
+                - paragraph [ref=e3274]: "差價: +9萬 (+1.3%)"
+                - paragraph [ref=e3275]: 符合行情
+              - generic [ref=e3276]:
+                - generic [ref=e3277]: A
+                - paragraph [ref=e3278]: 高信心
+          - generic [ref=e3279]:
+            - button "收藏" [ref=e3280]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e3281]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e3282]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e3283]:
+              - img
+              - text: 聯繫
+        - generic [ref=e3284]:
+          - generic [ref=e3285]:
+            - generic [ref=e3286]:
+              - img [ref=e3287]
+              - generic [ref=e3291]: 9 張照片
+            - button [ref=e3292]:
+              - img
+          - generic [ref=e3294]:
+            - generic [ref=e3295]:
+              - generic [ref=e3296]:
+                - generic [ref=e3297]: 🔴 110天
+                - generic [ref=e3298]: 中壢區
+              - heading "【中壢區】精裝修3房近捷運 4房2廳" [level=3] [ref=e3299]
+            - generic [ref=e3300]: "65"
+          - generic [ref=e3301]:
+            - generic [ref=e3303]:
+              - img [ref=e3304]
+              - generic [ref=e3307]: "推論地址: 桃園市中壢區中正路305號13樓"
+            - generic [ref=e3308]:
+              - generic [ref=e3309]: 68.2坪
+              - generic [ref=e3310]: ·
+              - generic [ref=e3311]: 44年屋齡
+              - generic [ref=e3312]: ·
+              - generic [ref=e3313]: 13F/22F
+              - generic [ref=e3314]: ·
+              - generic [ref=e3315]: 4房2廳1衛
+            - generic [ref=e3316]:
+              - generic [ref=e3317]:
+                - paragraph [ref=e3318]: 開價
+                - paragraph [ref=e3319]: 2,197萬
+                - paragraph [ref=e3320]: 32.2 萬/坪
+              - generic [ref=e3321]:
+                - paragraph [ref=e3322]: ML預測
+                - paragraph [ref=e3323]: 2,142萬
+                - paragraph [ref=e3324]: 31.4 萬/坪
+            - generic [ref=e3325]:
+              - generic [ref=e3326]:
+                - paragraph [ref=e3327]: "差價: +55萬 (+2.6%)"
+                - paragraph [ref=e3328]: 符合行情
+              - generic [ref=e3329]:
+                - generic [ref=e3330]: B
+                - paragraph [ref=e3331]: 可信賴
+          - generic [ref=e3332]:
+            - button "收藏" [ref=e3333]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e3334]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e3335]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e3336]:
+              - img
+              - text: 聯繫
+        - generic [ref=e4416]:
+          - generic [ref=e4417]:
+            - generic [ref=e4418]:
+              - img [ref=e4419]
+              - generic [ref=e4423]: 19 張照片
+            - button [ref=e4424]:
+              - img
+          - generic [ref=e4426]:
+            - generic [ref=e4427]:
+              - generic [ref=e4428]:
+                - generic [ref=e4429]: 🔴 91天
+                - generic [ref=e4430]: 平鎮區
+              - heading "【平鎮區】近公園景觀宅 4房2廳" [level=3] [ref=e4431]
+            - generic [ref=e4432]: "64"
+          - generic [ref=e4433]:
+            - generic [ref=e4435]:
+              - img [ref=e4436]
+              - generic [ref=e4439]: "推論地址: 桃園市平鎮區中正路209號20樓"
+            - generic [ref=e4440]:
+              - generic [ref=e4441]: 72.6坪
+              - generic [ref=e4442]: ·
+              - generic [ref=e4443]: 32年屋齡
+              - generic [ref=e4444]: ·
+              - generic [ref=e4445]: 20F/20F
+              - generic [ref=e4446]: ·
+              - generic [ref=e4447]: 4房2廳3衛
+            - generic [ref=e4448]:
+              - generic [ref=e4449]:
+                - paragraph [ref=e4450]: 開價
+                - paragraph [ref=e4451]: 2,523萬
+                - paragraph [ref=e4452]: 34.7 萬/坪
+              - generic [ref=e4453]:
+                - paragraph [ref=e4454]: ML預測
+                - paragraph [ref=e4455]: 2,689萬
+                - paragraph [ref=e4456]: 37.0 萬/坪
+            - generic [ref=e4457]:
+              - generic [ref=e4458]:
+                - paragraph [ref=e4459]: "差價: -166萬 (-6.2%)"
+                - paragraph [ref=e4460]: ✓ 低於行情
+              - generic [ref=e4461]:
+                - generic [ref=e4462]: C
+                - paragraph [ref=e4463]: 參考用
+          - generic [ref=e4464]:
+            - button "收藏" [ref=e4465]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e4466]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e4467]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e4468]:
+              - img
+              - text: 聯繫
+        - generic [ref=e4469]:
+          - generic [ref=e4470]:
+            - generic [ref=e4471]:
+              - img [ref=e4472]
+              - generic [ref=e4476]: 11 張照片
+            - button [ref=e4477]:
+              - img
+          - generic [ref=e4479]:
+            - generic [ref=e4480]:
+              - generic [ref=e4481]:
+                - generic [ref=e4482]: 🆕 4天
+                - generic [ref=e4483]: 八德區
+              - heading "【八德區】全新裝潢屋 3房1廳" [level=3] [ref=e4484]
+            - generic [ref=e4485]: "64"
+          - generic [ref=e4486]:
+            - generic [ref=e4487]:
+              - generic [ref=e4488]:
+                - img [ref=e4489]
+                - generic [ref=e4492]: "推論地址: 桃園市八德區中正路178號3樓"
+              - generic [ref=e4493]:
+                - img [ref=e4494]
+                - generic [ref=e4498]: "推論社區: 長虹花園"
+            - generic [ref=e4499]:
+              - generic [ref=e4500]: 42.7坪
+              - generic [ref=e4501]: ·
+              - generic [ref=e4502]: 9年屋齡
+              - generic [ref=e4503]: ·
+              - generic [ref=e4504]: 3F/13F
+              - generic [ref=e4505]: ·
+              - generic [ref=e4506]: 3房1廳1衛
+            - generic [ref=e4507]:
+              - generic [ref=e4508]:
+                - paragraph [ref=e4509]: 開價
+                - paragraph [ref=e4510]: 1,381萬
+                - paragraph [ref=e4511]: 32.4 萬/坪
+              - generic [ref=e4512]:
+                - paragraph [ref=e4513]: ML預測
+                - paragraph [ref=e4514]: 1,438萬
+                - paragraph [ref=e4515]: 33.7 萬/坪
+            - generic [ref=e4516]:
+              - generic [ref=e4517]:
+                - paragraph [ref=e4518]: "差價: -57萬 (-4.0%)"
+                - paragraph [ref=e4519]: 符合行情
+              - generic [ref=e4520]:
+                - generic [ref=e4521]: B
+                - paragraph [ref=e4522]: 可信賴
+          - generic [ref=e4523]:
+            - button "收藏" [ref=e4524]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e4525]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e4526]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e4527]:
+              - img
+              - text: 聯繫
+        - generic [ref=e4528]:
+          - generic [ref=e4529]:
+            - generic [ref=e4530]:
+              - img [ref=e4531]
+              - generic [ref=e4535]: 12 張照片
+            - button [ref=e4536]:
+              - img
+          - generic [ref=e4538]:
+            - generic [ref=e4539]:
+              - generic [ref=e4540]:
+                - generic [ref=e4541]: 🔴 114天
+                - generic [ref=e4542]: 復興區
+              - heading "【復興區】精裝修3房近捷運 5房2廳" [level=3] [ref=e4543]
+            - generic [ref=e4544]: "61"
+          - generic [ref=e4545]:
+            - generic [ref=e4546]:
+              - generic [ref=e4547]:
+                - img [ref=e4548]
+                - generic [ref=e4551]: "推論地址: 桃園市復興區中正路124號10樓"
+              - generic [ref=e4552]:
+                - img [ref=e4553]
+                - generic [ref=e4557]: "推論社區: 長虹天闊"
+            - generic [ref=e4558]:
+              - generic [ref=e4559]: 18.6坪
+              - generic [ref=e4560]: ·
+              - generic [ref=e4561]: 35年屋齡
+              - generic [ref=e4562]: ·
+              - generic [ref=e4563]: 10F/10F
+              - generic [ref=e4564]: ·
+              - generic [ref=e4565]: 5房2廳3衛
+            - generic [ref=e4566]:
+              - generic [ref=e4567]:
+                - paragraph [ref=e4568]: 開價
+                - paragraph [ref=e4569]: 490萬
+                - paragraph [ref=e4570]: 26.3 萬/坪
+              - generic [ref=e4571]:
+                - paragraph [ref=e4572]: ML預測
+                - paragraph [ref=e4573]: 484萬
+                - paragraph [ref=e4574]: 26.0 萬/坪
+            - generic [ref=e4575]:
+              - generic [ref=e4576]:
+                - paragraph [ref=e4577]: "差價: +6萬 (+1.2%)"
+                - paragraph [ref=e4578]: 符合行情
+              - generic [ref=e4579]:
+                - generic [ref=e4580]: A
+                - paragraph [ref=e4581]: 高信心
+          - generic [ref=e4582]:
+            - button "收藏" [ref=e4583]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e4584]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e4585]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e4586]:
+              - img
+              - text: 聯繫
+        - generic [ref=e4587]:
+          - generic [ref=e4588]:
+            - generic [ref=e4589]:
+              - img [ref=e4590]
+              - generic [ref=e4594]: 20 張照片
+            - button [ref=e4595]:
+              - img
+          - generic [ref=e4597]:
+            - generic [ref=e4598]:
+              - generic [ref=e4599]:
+                - generic [ref=e4600]: ⚠️ 78天
+                - generic [ref=e4601]: 八德區
+              - heading "【八德區】學區首選透天 1房1廳" [level=3] [ref=e4602]
+            - generic [ref=e4603]: "59"
+          - generic [ref=e4604]:
+            - generic [ref=e4605]:
+              - generic [ref=e4606]:
+                - img [ref=e4607]
+                - generic [ref=e4610]: "推論地址: 桃園市八德區中正路364號10樓"
+              - generic [ref=e4611]:
+                - img [ref=e4612]
+                - generic [ref=e4616]: "推論社區: 世紀天闊"
+            - generic [ref=e4617]:
+              - generic [ref=e4618]: 71.1坪
+              - generic [ref=e4619]: ·
+              - generic [ref=e4620]: 27年屋齡
+              - generic [ref=e4621]: ·
+              - generic [ref=e4622]: 10F/11F
+              - generic [ref=e4623]: ·
+              - generic [ref=e4624]: 1房1廳2衛
+            - generic [ref=e4625]:
+              - generic [ref=e4626]:
+                - paragraph [ref=e4627]: 開價
+                - paragraph [ref=e4628]: 3,134萬
+                - paragraph [ref=e4629]: 44.1 萬/坪
+              - generic [ref=e4630]:
+                - paragraph [ref=e4631]: ML預測
+                - paragraph [ref=e4632]: 3,251萬
+                - paragraph [ref=e4633]: 45.7 萬/坪
+            - generic [ref=e4634]:
+              - generic [ref=e4635]:
+                - paragraph [ref=e4636]: "差價: -117萬 (-3.6%)"
+                - paragraph [ref=e4637]: 符合行情
+              - generic [ref=e4638]:
+                - generic [ref=e4639]: A
+                - paragraph [ref=e4640]: 高信心
+          - generic [ref=e4641]:
+            - button "收藏" [ref=e4642]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e4643]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e4644]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e4645]:
+              - img
+              - text: 聯繫
+        - generic [ref=e4646]:
+          - generic [ref=e4647]:
+            - generic [ref=e4648]:
+              - img [ref=e4649]
+              - generic [ref=e4653]: 19 張照片
+            - button [ref=e4654]:
+              - img
+          - generic [ref=e4656]:
+            - generic [ref=e4657]:
+              - generic [ref=e4658]:
+                - generic [ref=e4659]: 🔴 108天
+                - generic [ref=e4660]: 龍潭區
+              - heading "【龍潭區】近公園景觀宅 1房2廳" [level=3] [ref=e4661]
+            - generic [ref=e4662]: "58"
+          - generic [ref=e4663]:
+            - generic [ref=e4664]:
+              - generic [ref=e4665]:
+                - img [ref=e4666]
+                - generic [ref=e4669]: "推論地址: 桃園市龍潭區中正路74號2樓"
+              - generic [ref=e4670]:
+                - img [ref=e4671]
+                - generic [ref=e4675]: "推論社區: 國泰花園"
+            - generic [ref=e4676]:
+              - generic [ref=e4677]: 67.2坪
+              - generic [ref=e4678]: ·
+              - generic [ref=e4679]: 31年屋齡
+              - generic [ref=e4680]: ·
+              - generic [ref=e4681]: 2F/25F
+              - generic [ref=e4682]: ·
+              - generic [ref=e4683]: 1房2廳1衛
+            - generic [ref=e4684]:
+              - generic [ref=e4685]:
+                - paragraph [ref=e4686]: 開價
+                - paragraph [ref=e4687]: 1,479萬
+                - paragraph [ref=e4688]: 22.0 萬/坪
+              - generic [ref=e4689]:
+                - paragraph [ref=e4690]: ML預測
+                - paragraph [ref=e4691]: 1,584萬
+                - paragraph [ref=e4692]: 23.6 萬/坪
+            - generic [ref=e4693]:
+              - generic [ref=e4694]:
+                - paragraph [ref=e4695]: "差價: -105萬 (-6.6%)"
+                - paragraph [ref=e4696]: ✓ 低於行情
+              - generic [ref=e4697]:
+                - generic [ref=e4698]: A
+                - paragraph [ref=e4699]: 高信心
+          - generic [ref=e4700]:
+            - button "收藏" [ref=e4701]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e4702]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e4703]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e4704]:
+              - img
+              - text: 聯繫
+        - generic [ref=e4705]:
+          - generic [ref=e4706]:
+            - generic [ref=e4707]:
+              - img [ref=e4708]
+              - generic [ref=e4712]: 9 張照片
+            - button [ref=e4713]:
+              - img
+          - generic [ref=e4715]:
+            - generic [ref=e4716]:
+              - generic [ref=e4717]:
+                - generic [ref=e4718]: 🕒 29天
+                - generic [ref=e4719]: 龍潭區
+              - heading "【龍潭區】高樓層採光佳 3房2廳" [level=3] [ref=e4720]
+            - generic [ref=e4721]: "58"
+          - generic [ref=e4722]:
+            - generic [ref=e4723]:
+              - generic [ref=e4724]:
+                - img [ref=e4725]
+                - generic [ref=e4728]: "推論地址: 桃園市龍潭區中正路299號7樓"
+              - generic [ref=e4729]:
+                - img [ref=e4730]
+                - generic [ref=e4734]: "推論社區: 世紀天闊"
+            - generic [ref=e4735]:
+              - generic [ref=e4736]: 71.3坪
+              - generic [ref=e4737]: ·
+              - generic [ref=e4738]: 34年屋齡
+              - generic [ref=e4739]: ·
+              - generic [ref=e4740]: 7F/9F
+              - generic [ref=e4741]: ·
+              - generic [ref=e4742]: 3房2廳3衛
+            - generic [ref=e4743]:
+              - generic [ref=e4744]:
+                - paragraph [ref=e4745]: 開價
+                - paragraph [ref=e4746]: 3,002萬
+                - paragraph [ref=e4747]: 42.1 萬/坪
+              - generic [ref=e4748]:
+                - paragraph [ref=e4749]: ML預測
+                - paragraph [ref=e4750]: 3,275萬
+                - paragraph [ref=e4751]: 45.9 萬/坪
+            - generic [ref=e4752]:
+              - generic [ref=e4753]:
+                - paragraph [ref=e4754]: "差價: -273萬 (-8.3%)"
+                - paragraph [ref=e4755]: ✓ 低於行情
+              - generic [ref=e4756]:
+                - generic [ref=e4757]: B
+                - paragraph [ref=e4758]: 可信賴
+          - generic [ref=e4759]:
+            - button "收藏" [ref=e4760]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e4761]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e4762]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e4763]:
+              - img
+              - text: 聯繫
+        - generic [ref=e4764]:
+          - generic [ref=e4765]:
+            - generic [ref=e4766]:
+              - img [ref=e4767]
+              - generic [ref=e4771]: 16 張照片
+            - button [ref=e4772]:
+              - img
+          - generic [ref=e4774]:
+            - generic [ref=e4775]:
+              - generic [ref=e4776]:
+                - generic [ref=e4777]: 🔴 104天
+                - generic [ref=e4778]: 龜山區
+              - heading "【龜山區】水岸第一排 2房2廳" [level=3] [ref=e4779]
+            - generic [ref=e4780]: "58"
+          - generic [ref=e4781]:
+            - generic [ref=e4782]:
+              - generic [ref=e4783]:
+                - img [ref=e4784]
+                - generic [ref=e4787]: "推論地址: 桃園市龜山區中正路404號13樓"
+              - generic [ref=e4788]:
+                - img [ref=e4789]
+                - generic [ref=e4793]: "推論社區: 世紀首府"
+            - generic [ref=e4794]:
+              - generic [ref=e4795]: 73.5坪
+              - generic [ref=e4796]: ·
+              - generic [ref=e4797]: 12年屋齡
+              - generic [ref=e4798]: ·
+              - generic [ref=e4799]: 13F/16F
+              - generic [ref=e4800]: ·
+              - generic [ref=e4801]: 2房2廳1衛
+            - generic [ref=e4802]:
+              - generic [ref=e4803]:
+                - paragraph [ref=e4804]: 開價
+                - paragraph [ref=e4805]: 3,459萬
+                - paragraph [ref=e4806]: 47.1 萬/坪
+              - generic [ref=e4807]:
+                - paragraph [ref=e4808]: ML預測
+                - paragraph [ref=e4809]: 3,529萬
+                - paragraph [ref=e4810]: 48.0 萬/坪
+            - generic [ref=e4811]:
+              - generic [ref=e4812]:
+                - paragraph [ref=e4813]: "差價: -70萬 (-2.0%)"
+                - paragraph [ref=e4814]: 符合行情
+              - generic [ref=e4815]:
+                - generic [ref=e4816]: C
+                - paragraph [ref=e4817]: 參考用
+          - generic [ref=e4818]:
+            - button "收藏" [ref=e4819]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e4820]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e4821]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e4822]:
+              - img
+              - text: 聯繫
+        - generic [ref=e3337]:
+          - generic [ref=e3338]:
+            - generic [ref=e3339]:
+              - img [ref=e3340]
+              - generic [ref=e3344]: 4 張照片
+            - button [ref=e3345]:
+              - img
+          - generic [ref=e3347]:
+            - generic [ref=e3348]:
+              - generic [ref=e3349]:
+                - generic [ref=e3350]: ⏰ 39天
+                - generic [ref=e3351]: 中壢區
+              - heading "【中壢區】精裝修3房近捷運 1房1廳" [level=3] [ref=e3352]
+            - generic [ref=e3353]: "58"
+          - generic [ref=e3354]:
+            - generic [ref=e3355]:
+              - generic [ref=e3356]:
+                - img [ref=e3357]
+                - generic [ref=e3360]: "推論地址: 桃園市中壢區中正路46號16樓"
+              - generic [ref=e3361]:
+                - img [ref=e3362]
+                - generic [ref=e3366]: "推論社區: 遠雄花園"
+            - generic [ref=e3367]:
+              - generic [ref=e3368]: 34.1坪
+              - generic [ref=e3369]: ·
+              - generic [ref=e3370]: 16年屋齡
+              - generic [ref=e3371]: ·
+              - generic [ref=e3372]: 16F/24F
+              - generic [ref=e3373]: ·
+              - generic [ref=e3374]: 1房1廳3衛
+            - generic [ref=e3375]:
+              - generic [ref=e3376]:
+                - paragraph [ref=e3377]: 開價
+                - paragraph [ref=e3378]: 1,474萬
+                - paragraph [ref=e3379]: 43.3 萬/坪
+              - generic [ref=e3380]:
+                - paragraph [ref=e3381]: ML預測
+                - paragraph [ref=e3382]: 1,628萬
+                - paragraph [ref=e3383]: 47.8 萬/坪
+            - generic [ref=e3384]:
+              - generic [ref=e3385]:
+                - paragraph [ref=e3386]: "差價: -154萬 (-9.5%)"
+                - paragraph [ref=e3387]: ✓ 低於行情
+              - generic [ref=e3388]:
+                - generic [ref=e3389]: C
+                - paragraph [ref=e3390]: 參考用
+          - generic [ref=e3391]:
+            - button "收藏" [ref=e3392]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e3393]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e3394]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e3395]:
+              - img
+              - text: 聯繫
+        - generic [ref=e4823]:
+          - generic [ref=e4824]:
+            - generic [ref=e4825]:
+              - img [ref=e4826]
+              - generic [ref=e4830]: 9 張照片
+            - button [ref=e4831]:
+              - img
+          - generic [ref=e4833]:
+            - generic [ref=e4834]:
+              - generic [ref=e4835]:
+                - generic [ref=e4836]: ⏰ 44天
+                - generic [ref=e4837]: 龍潭區
+              - heading "【龍潭區】近公園景觀宅 1房2廳" [level=3] [ref=e4838]
+            - generic [ref=e4839]: "57"
+          - generic [ref=e4840]:
+            - generic [ref=e4841]:
+              - generic [ref=e4842]:
+                - img [ref=e4843]
+                - generic [ref=e4846]: "推論地址: 桃園市龍潭區中正路334號1樓"
+              - generic [ref=e4847]:
+                - img [ref=e4848]
+                - generic [ref=e4852]: "推論社區: 國泰首府"
+            - generic [ref=e4853]:
+              - generic [ref=e4854]: 49.9坪
+              - generic [ref=e4855]: ·
+              - generic [ref=e4856]: 41年屋齡
+              - generic [ref=e4857]: ·
+              - generic [ref=e4858]: 1F/9F
+              - generic [ref=e4859]: ·
+              - generic [ref=e4860]: 1房2廳1衛
+            - generic [ref=e4861]:
+              - generic [ref=e4862]:
+                - paragraph [ref=e4863]: 開價
+                - paragraph [ref=e4864]: 1,538萬
+                - paragraph [ref=e4865]: 30.9 萬/坪
+              - generic [ref=e4866]:
+                - paragraph [ref=e4867]: ML預測
+                - paragraph [ref=e4868]: 1,499萬
+                - paragraph [ref=e4869]: 30.1 萬/坪
+            - generic [ref=e4870]:
+              - generic [ref=e4871]:
+                - paragraph [ref=e4872]: "差價: +39萬 (+2.6%)"
+                - paragraph [ref=e4873]: 符合行情
+              - generic [ref=e4874]:
+                - generic [ref=e4875]: A
+                - paragraph [ref=e4876]: 高信心
+          - generic [ref=e4877]:
+            - button "收藏" [ref=e4878]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e4879]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e4880]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e4881]:
+              - img
+              - text: 聯繫
+        - generic [ref=e4882]:
+          - generic [ref=e4883]:
+            - generic [ref=e4884]:
+              - img [ref=e4885]
+              - generic [ref=e4889]: 9 張照片
+            - button [ref=e4890]:
+              - img
+          - generic [ref=e4892]:
+            - generic [ref=e4893]:
+              - generic [ref=e4894]:
+                - generic [ref=e4895]: ⚠️ 82天
+                - generic [ref=e4896]: 楊梅區
+              - heading "【楊梅區】精裝修3房近捷運 3房2廳" [level=3] [ref=e4897]
+            - generic [ref=e4898]: "53"
+          - generic [ref=e4899]:
+            - generic [ref=e4901]:
+              - img [ref=e4902]
+              - generic [ref=e4905]: "推論地址: 桃園市楊梅區中正路323號12樓"
+            - generic [ref=e4906]:
+              - generic [ref=e4907]: 22.5坪
+              - generic [ref=e4908]: ·
+              - generic [ref=e4909]: 22年屋齡
+              - generic [ref=e4910]: ·
+              - generic [ref=e4911]: 12F/25F
+              - generic [ref=e4912]: ·
+              - generic [ref=e4913]: 3房2廳1衛
+            - generic [ref=e4914]:
+              - generic [ref=e4915]:
+                - paragraph [ref=e4916]: 開價
+                - paragraph [ref=e4917]: 533萬
+                - paragraph [ref=e4918]: 23.7 萬/坪
+              - generic [ref=e4919]:
+                - paragraph [ref=e4920]: ML預測
+                - paragraph [ref=e4921]: 599萬
+                - paragraph [ref=e4922]: 26.6 萬/坪
+            - generic [ref=e4923]:
+              - generic [ref=e4924]:
+                - paragraph [ref=e4925]: "差價: -66萬 (-11.0%)"
+                - paragraph [ref=e4926]: ✓ 低於行情
+              - generic [ref=e4927]:
+                - generic [ref=e4928]: A
+                - paragraph [ref=e4929]: 高信心
+          - generic [ref=e4930]:
+            - button "收藏" [ref=e4931]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e4932]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e4933]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e4934]:
+              - img
+              - text: 聯繫
+        - generic [ref=e4935]:
+          - generic [ref=e4936]:
+            - generic [ref=e4937]:
+              - img [ref=e4938]
+              - generic [ref=e4942]: 13 張照片
+            - button [ref=e4943]:
+              - img
+          - generic [ref=e4945]:
+            - generic [ref=e4946]:
+              - generic [ref=e4947]:
+                - generic [ref=e4948]: 🔴 113天
+                - generic [ref=e4949]: 大溪區
+              - heading "【大溪區】全新裝潢屋 3房1廳" [level=3] [ref=e4950]
+            - generic [ref=e4951]: "50"
+          - generic [ref=e4952]:
+            - generic [ref=e4954]:
+              - img [ref=e4955]
+              - generic [ref=e4958]: "推論地址: 桃園市大溪區中正路32號6樓"
+            - generic [ref=e4959]:
+              - generic [ref=e4960]: 24.0坪
+              - generic [ref=e4961]: ·
+              - generic [ref=e4962]: 4年屋齡
+              - generic [ref=e4963]: ·
+              - generic [ref=e4964]: 6F/10F
+              - generic [ref=e4965]: ·
+              - generic [ref=e4966]: 3房1廳3衛
+            - generic [ref=e4967]:
+              - generic [ref=e4968]:
+                - paragraph [ref=e4969]: 開價
+                - paragraph [ref=e4970]: 592萬
+                - paragraph [ref=e4971]: 24.6 萬/坪
+              - generic [ref=e4972]:
+                - paragraph [ref=e4973]: ML預測
+                - paragraph [ref=e4974]: 663萬
+                - paragraph [ref=e4975]: 27.6 萬/坪
+            - generic [ref=e4976]:
+              - generic [ref=e4977]:
+                - paragraph [ref=e4978]: "差價: -71萬 (-10.7%)"
+                - paragraph [ref=e4979]: ✓ 低於行情
+              - generic [ref=e4980]:
+                - generic [ref=e4981]: C
+                - paragraph [ref=e4982]: 參考用
+          - generic [ref=e4983]:
+            - button "收藏" [ref=e4984]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e4985]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e4986]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e4987]:
+              - img
+              - text: 聯繫
+        - generic [ref=e4988]:
+          - generic [ref=e4989]:
+            - generic [ref=e4990]:
+              - img [ref=e4991]
+              - generic [ref=e4995]: 5 張照片
+            - button [ref=e4996]:
+              - img
+          - generic [ref=e4998]:
+            - generic [ref=e4999]:
+              - generic [ref=e5000]:
+                - generic [ref=e5001]: 🆕 1天
+                - generic [ref=e5002]: 楊梅區
+              - heading "【楊梅區】水岸第一排 4房2廳" [level=3] [ref=e5003]
+            - generic [ref=e5004]: "49"
+          - generic [ref=e5005]:
+            - generic [ref=e5006]:
+              - generic [ref=e5007]:
+                - img [ref=e5008]
+                - generic [ref=e5011]: "推論地址: 桃園市楊梅區中正路252號2樓"
+              - generic [ref=e5012]:
+                - img [ref=e5013]
+                - generic [ref=e5017]: "推論社區: 世紀大廈"
+            - generic [ref=e5018]:
+              - generic [ref=e5019]: 39.6坪
+              - generic [ref=e5020]: ·
+              - generic [ref=e5021]: 28年屋齡
+              - generic [ref=e5022]: ·
+              - generic [ref=e5023]: 2F/14F
+              - generic [ref=e5024]: ·
+              - generic [ref=e5025]: 4房2廳3衛
+            - generic [ref=e5026]:
+              - generic [ref=e5027]:
+                - paragraph [ref=e5028]: 開價
+                - paragraph [ref=e5029]: 1,681萬
+                - paragraph [ref=e5030]: 42.5 萬/坪
+              - generic [ref=e5031]:
+                - paragraph [ref=e5032]: ML預測
+                - paragraph [ref=e5033]: 1,572萬
+                - paragraph [ref=e5034]: 39.7 萬/坪
+            - generic [ref=e5035]:
+              - generic [ref=e5036]:
+                - paragraph [ref=e5037]: "差價: +109萬 (+6.9%)"
+                - paragraph [ref=e5038]: 高於行情
+              - generic [ref=e5039]:
+                - generic [ref=e5040]: C
+                - paragraph [ref=e5041]: 參考用
+          - generic [ref=e5042]:
+            - button "收藏" [ref=e5043]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e5044]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e5045]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e5046]:
+              - img
+              - text: 聯繫
+        - generic [ref=e5047]:
+          - generic [ref=e5048]:
+            - generic [ref=e5049]:
+              - img [ref=e5050]
+              - generic [ref=e5054]: 16 張照片
+            - button [ref=e5055]:
+              - img
+          - generic [ref=e5057]:
+            - generic [ref=e5058]:
+              - generic [ref=e5059]:
+                - generic [ref=e5060]: 🕒 25天
+                - generic [ref=e5061]: 楊梅區
+              - heading "【楊梅區】全新裝潢屋 5房2廳" [level=3] [ref=e5062]
+            - generic [ref=e5063]: "48"
+          - generic [ref=e5064]:
+            - generic [ref=e5066]:
+              - img [ref=e5067]
+              - generic [ref=e5070]: "推論地址: 桃園市楊梅區中正路181號5樓"
+            - generic [ref=e5071]:
+              - generic [ref=e5072]: 76.0坪
+              - generic [ref=e5073]: ·
+              - generic [ref=e5074]: 42年屋齡
+              - generic [ref=e5075]: ·
+              - generic [ref=e5076]: 5F/23F
+              - generic [ref=e5077]: ·
+              - generic [ref=e5078]: 5房2廳2衛
+            - generic [ref=e5079]:
+              - generic [ref=e5080]:
+                - paragraph [ref=e5081]: 開價
+                - paragraph [ref=e5082]: 2,512萬
+                - paragraph [ref=e5083]: 33.1 萬/坪
+              - generic [ref=e5084]:
+                - paragraph [ref=e5085]: ML預測
+                - paragraph [ref=e5086]: 2,649萬
+                - paragraph [ref=e5087]: 34.9 萬/坪
+            - generic [ref=e5088]:
+              - generic [ref=e5089]:
+                - paragraph [ref=e5090]: "差價: -137萬 (-5.2%)"
+                - paragraph [ref=e5091]: ✓ 低於行情
+              - generic [ref=e5092]:
+                - generic [ref=e5093]: A
+                - paragraph [ref=e5094]: 高信心
+          - generic [ref=e5095]:
+            - button "收藏" [ref=e5096]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e5097]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e5098]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e5099]:
+              - img
+              - text: 聯繫
+        - generic [ref=e5100]:
+          - generic [ref=e5101]:
+            - generic [ref=e5102]:
+              - img [ref=e5103]
+              - generic [ref=e5107]: 13 張照片
+            - button [ref=e5108]:
+              - img
+          - generic [ref=e5110]:
+            - generic [ref=e5111]:
+              - generic [ref=e5112]:
+                - generic [ref=e5113]: 🔴 95天
+                - generic [ref=e5114]: 龍潭區
+              - heading "【龍潭區】學區首選透天 5房2廳" [level=3] [ref=e5115]
+            - generic [ref=e5116]: "47"
+          - generic [ref=e5117]:
+            - generic [ref=e5118]:
+              - generic [ref=e5119]:
+                - img [ref=e5120]
+                - generic [ref=e5123]: "推論地址: 桃園市龍潭區中正路101號12樓"
+              - generic [ref=e5124]:
+                - img [ref=e5125]
+                - generic [ref=e5129]: "推論社區: 國泰大廈"
+            - generic [ref=e5130]:
+              - generic [ref=e5131]: 42.2坪
+              - generic [ref=e5132]: ·
+              - generic [ref=e5133]: 17年屋齡
+              - generic [ref=e5134]: ·
+              - generic [ref=e5135]: 12F/24F
+              - generic [ref=e5136]: ·
+              - generic [ref=e5137]: 5房2廳2衛
+            - generic [ref=e5138]:
+              - generic [ref=e5139]:
+                - paragraph [ref=e5140]: 開價
+                - paragraph [ref=e5141]: 1,290萬
+                - paragraph [ref=e5142]: 30.6 萬/坪
+              - generic [ref=e5143]:
+                - paragraph [ref=e5144]: ML預測
+                - paragraph [ref=e5145]: 1,458萬
+                - paragraph [ref=e5146]: 34.6 萬/坪
+            - generic [ref=e5147]:
+              - generic [ref=e5148]:
+                - paragraph [ref=e5149]: "差價: -168萬 (-11.5%)"
+                - paragraph [ref=e5150]: ✓ 低於行情
+              - generic [ref=e5151]:
+                - generic [ref=e5152]: C
+                - paragraph [ref=e5153]: 參考用
+          - generic [ref=e5154]:
+            - button "收藏" [ref=e5155]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e5156]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e5157]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e5158]:
+              - img
+              - text: 聯繫
+        - generic [ref=e5159]:
+          - generic [ref=e5160]:
+            - generic [ref=e5161]:
+              - img [ref=e5162]
+              - generic [ref=e5166]: 8 張照片
+            - button [ref=e5167]:
+              - img
+          - generic [ref=e5169]:
+            - generic [ref=e5170]:
+              - generic [ref=e5171]:
+                - generic [ref=e5172]: ⏰ 39天
+                - generic [ref=e5173]: 觀音區
+              - heading "【觀音區】近公園景觀宅 5房2廳" [level=3] [ref=e5174]
+            - generic [ref=e5175]: "47"
+          - generic [ref=e5176]:
+            - generic [ref=e5177]:
+              - generic [ref=e5178]:
+                - img [ref=e5179]
+                - generic [ref=e5182]: "推論地址: 桃園市觀音區中正路257號2樓"
+              - generic [ref=e5183]:
+                - img [ref=e5184]
+                - generic [ref=e5188]: "推論社區: 長虹首府"
+            - generic [ref=e5189]:
+              - generic [ref=e5190]: 46.7坪
+              - generic [ref=e5191]: ·
+              - generic [ref=e5192]: 9年屋齡
+              - generic [ref=e5193]: ·
+              - generic [ref=e5194]: 2F/5F
+              - generic [ref=e5195]: ·
+              - generic [ref=e5196]: 5房2廳1衛
+            - generic [ref=e5197]:
+              - generic [ref=e5198]:
+                - paragraph [ref=e5199]: 開價
+                - paragraph [ref=e5200]: 1,559萬
+                - paragraph [ref=e5201]: 33.4 萬/坪
+              - generic [ref=e5202]:
+                - paragraph [ref=e5203]: ML預測
+                - paragraph [ref=e5204]: 1,438萬
+                - paragraph [ref=e5205]: 30.8 萬/坪
+            - generic [ref=e5206]:
+              - generic [ref=e5207]:
+                - paragraph [ref=e5208]: "差價: +121萬 (+8.4%)"
+                - paragraph [ref=e5209]: 高於行情
+              - generic [ref=e5210]:
+                - generic [ref=e5211]: B
+                - paragraph [ref=e5212]: 可信賴
+          - generic [ref=e5213]:
+            - button "收藏" [ref=e5214]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e5215]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e5216]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e5217]:
+              - img
+              - text: 聯繫
+        - generic [ref=e5218]:
+          - generic [ref=e5219]:
+            - generic [ref=e5220]:
+              - img [ref=e5221]
+              - generic [ref=e5225]: 13 張照片
+            - button [ref=e5226]:
+              - img
+          - generic [ref=e5228]:
+            - generic [ref=e5229]:
+              - generic [ref=e5230]:
+                - generic [ref=e5231]: ⏰ 32天
+                - generic [ref=e5232]: 新屋區
+              - heading "【新屋區】商圈核心地段 5房1廳" [level=3] [ref=e5233]
+            - generic [ref=e5234]: "42"
+          - generic [ref=e5235]:
+            - generic [ref=e5237]:
+              - img [ref=e5238]
+              - generic [ref=e5241]: "推論地址: 桃園市新屋區中正路268號3樓"
+            - generic [ref=e5242]:
+              - generic [ref=e5243]: 79.3坪
+              - generic [ref=e5244]: ·
+              - generic [ref=e5245]: 28年屋齡
+              - generic [ref=e5246]: ·
+              - generic [ref=e5247]: 3F/6F
+              - generic [ref=e5248]: ·
+              - generic [ref=e5249]: 5房1廳2衛
+            - generic [ref=e5250]:
+              - generic [ref=e5251]:
+                - paragraph [ref=e5252]: 開價
+                - paragraph [ref=e5253]: 1,949萬
+                - paragraph [ref=e5254]: 24.6 萬/坪
+              - generic [ref=e5255]:
+                - paragraph [ref=e5256]: ML預測
+                - paragraph [ref=e5257]: 1,938萬
+                - paragraph [ref=e5258]: 24.5 萬/坪
+            - generic [ref=e5259]:
+              - generic [ref=e5260]:
+                - paragraph [ref=e5261]: "差價: +11萬 (+0.6%)"
+                - paragraph [ref=e5262]: 符合行情
+              - generic [ref=e5263]:
+                - generic [ref=e5264]: C
+                - paragraph [ref=e5265]: 參考用
+          - generic [ref=e5266]:
+            - button "收藏" [ref=e5267]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e5268]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e5269]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e5270]:
+              - img
+              - text: 聯繫
+        - generic [ref=e5271]:
+          - generic [ref=e5272]:
+            - img [ref=e5274]
+            - button [ref=e5277]:
+              - img
+          - generic [ref=e5279]:
+            - generic [ref=e5280]:
+              - generic [ref=e5281]:
+                - generic [ref=e5282]: 🆕 4天
+                - generic [ref=e5283]: 蘆竹區
+              - heading "【蘆竹區】精裝修3房近捷運 1房1廳" [level=3] [ref=e5284]
+            - generic [ref=e5285]: "40"
+          - generic [ref=e5286]:
+            - generic [ref=e5287]:
+              - generic [ref=e5288]:
+                - img [ref=e5289]
+                - generic [ref=e5292]: "推論地址: 桃園市蘆竹區中正路143號6樓"
+              - generic [ref=e5293]:
+                - img [ref=e5294]
+                - generic [ref=e5298]: "推論社區: 國泰首府"
+            - generic [ref=e5299]:
+              - generic [ref=e5300]: 79.8坪
+              - generic [ref=e5301]: ·
+              - generic [ref=e5302]: 29年屋齡
+              - generic [ref=e5303]: ·
+              - generic [ref=e5304]: 6F/10F
+              - generic [ref=e5305]: ·
+              - generic [ref=e5306]: 1房1廳2衛
+            - generic [ref=e5307]:
+              - generic [ref=e5308]:
+                - paragraph [ref=e5309]: 開價
+                - paragraph [ref=e5310]: 1,933萬
+                - paragraph [ref=e5311]: 24.2 萬/坪
+              - generic [ref=e5312]:
+                - paragraph [ref=e5313]: ML預測
+                - paragraph [ref=e5314]: 1,753萬
+                - paragraph [ref=e5315]: 22.0 萬/坪
+            - generic [ref=e5316]:
+              - generic [ref=e5317]:
+                - paragraph [ref=e5318]: "差價: +180萬 (+10.3%)"
+                - paragraph [ref=e5319]: 高於行情
+              - generic [ref=e5320]:
+                - generic [ref=e5321]: C
+                - paragraph [ref=e5322]: 參考用
+          - generic [ref=e5323]:
+            - button "收藏" [ref=e5324]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e5325]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e5326]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e5327]:
+              - img
+              - text: 聯繫
+        - generic [ref=e5328]:
+          - generic [ref=e5329]:
+            - generic [ref=e5330]:
+              - img [ref=e5331]
+              - generic [ref=e5335]: 16 張照片
+            - button [ref=e5336]:
+              - img
+          - generic [ref=e5338]:
+            - generic [ref=e5339]:
+              - generic [ref=e5340]:
+                - generic [ref=e5341]: 🕒 9天
+                - generic [ref=e5342]: 觀音區
+              - heading "【觀音區】高樓層採光佳 3房2廳" [level=3] [ref=e5343]
+            - generic [ref=e5344]: "40"
+          - generic [ref=e5345]:
+            - generic [ref=e5347]:
+              - img [ref=e5348]
+              - generic [ref=e5351]: "推論地址: 桃園市觀音區中正路274號12樓"
+            - generic [ref=e5352]:
+              - generic [ref=e5353]: 26.7坪
+              - generic [ref=e5354]: ·
+              - generic [ref=e5355]: 30年屋齡
+              - generic [ref=e5356]: ·
+              - generic [ref=e5357]: 12F/13F
+              - generic [ref=e5358]: ·
+              - generic [ref=e5359]: 3房2廳1衛
+            - generic [ref=e5360]:
+              - generic [ref=e5361]:
+                - paragraph [ref=e5362]: 開價
+                - paragraph [ref=e5363]: 738萬
+                - paragraph [ref=e5364]: 27.6 萬/坪
+              - generic [ref=e5365]:
+                - paragraph [ref=e5366]: ML預測
+                - paragraph [ref=e5367]: 689萬
+                - paragraph [ref=e5368]: 25.8 萬/坪
+            - generic [ref=e5369]:
+              - generic [ref=e5370]:
+                - paragraph [ref=e5371]: "差價: +49萬 (+7.1%)"
+                - paragraph [ref=e5372]: 高於行情
+              - generic [ref=e5373]:
+                - generic [ref=e5374]: A
+                - paragraph [ref=e5375]: 高信心
+          - generic [ref=e5376]:
+            - button "收藏" [ref=e5377]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e5378]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e5379]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e5380]:
+              - img
+              - text: 聯繫
+        - generic [ref=e5381]:
+          - generic [ref=e5382]:
+            - generic [ref=e5383]:
+              - img [ref=e5384]
+              - generic [ref=e5388]: 3 張照片
+            - button [ref=e5389]:
+              - img
+          - generic [ref=e5391]:
+            - generic [ref=e5392]:
+              - generic [ref=e5393]:
+                - generic [ref=e5394]: ⚠️ 82天
+                - generic [ref=e5395]: 蘆竹區
+              - heading "【蘆竹區】水岸第一排 3房2廳" [level=3] [ref=e5396]
+            - generic [ref=e5397]: "40"
+          - generic [ref=e5398]:
+            - generic [ref=e5399]:
+              - generic [ref=e5400]:
+                - img [ref=e5401]
+                - generic [ref=e5404]: "推論地址: 桃園市蘆竹區中正路212號7樓"
+              - generic [ref=e5405]:
+                - img [ref=e5406]
+                - generic [ref=e5410]: "推論社區: 世紀首府"
+            - generic [ref=e5411]:
+              - generic [ref=e5412]: 27.5坪
+              - generic [ref=e5413]: ·
+              - generic [ref=e5414]: 21年屋齡
+              - generic [ref=e5415]: ·
+              - generic [ref=e5416]: 7F/10F
+              - generic [ref=e5417]: ·
+              - generic [ref=e5418]: 3房2廳1衛
+            - generic [ref=e5419]:
+              - generic [ref=e5420]:
+                - paragraph [ref=e5421]: 開價
+                - paragraph [ref=e5422]: 1,287萬
+                - paragraph [ref=e5423]: 46.8 萬/坪
+              - generic [ref=e5424]:
+                - paragraph [ref=e5425]: ML預測
+                - paragraph [ref=e5426]: 1,427萬
+                - paragraph [ref=e5427]: 51.9 萬/坪
+            - generic [ref=e5428]:
+              - generic [ref=e5429]:
+                - paragraph [ref=e5430]: "差價: -140萬 (-9.8%)"
+                - paragraph [ref=e5431]: ✓ 低於行情
+              - generic [ref=e5432]:
+                - generic [ref=e5433]: A
+                - paragraph [ref=e5434]: 高信心
+          - generic [ref=e5435]:
+            - button "收藏" [ref=e5436]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e5437]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e5438]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e5439]:
+              - img
+              - text: 聯繫
+        - generic [ref=e5440]:
+          - generic [ref=e5441]:
+            - generic [ref=e5442]:
+              - img [ref=e5443]
+              - generic [ref=e5447]: 13 張照片
+            - button [ref=e5448]:
+              - img
+          - generic [ref=e5450]:
+            - generic [ref=e5451]:
+              - generic [ref=e5452]:
+                - generic [ref=e5453]: 🕒 25天
+                - generic [ref=e5454]: 龍潭區
+              - heading "【龍潭區】精裝修3房近捷運 1房1廳" [level=3] [ref=e5455]
+            - generic [ref=e5456]: "38"
+          - generic [ref=e5457]:
+            - generic [ref=e5458]:
+              - generic [ref=e5459]:
+                - img [ref=e5460]
+                - generic [ref=e5463]: "推論地址: 桃園市龍潭區中正路330號10樓"
+              - generic [ref=e5464]:
+                - img [ref=e5465]
+                - generic [ref=e5469]: "推論社區: 國泰天闊"
+            - generic [ref=e5470]:
+              - generic [ref=e5471]: 43.4坪
+              - generic [ref=e5472]: ·
+              - generic [ref=e5473]: 12年屋齡
+              - generic [ref=e5474]: ·
+              - generic [ref=e5475]: 10F/21F
+              - generic [ref=e5476]: ·
+              - generic [ref=e5477]: 1房1廳3衛
+            - generic [ref=e5478]:
+              - generic [ref=e5479]:
+                - paragraph [ref=e5480]: 開價
+                - paragraph [ref=e5481]: 2,214萬
+                - paragraph [ref=e5482]: 51.0 萬/坪
+              - generic [ref=e5483]:
+                - paragraph [ref=e5484]: ML預測
+                - paragraph [ref=e5485]: 2,019萬
+                - paragraph [ref=e5486]: 46.5 萬/坪
+            - generic [ref=e5487]:
+              - generic [ref=e5488]:
+                - paragraph [ref=e5489]: "差價: +195萬 (+9.7%)"
+                - paragraph [ref=e5490]: 高於行情
+              - generic [ref=e5491]:
+                - generic [ref=e5492]: A
+                - paragraph [ref=e5493]: 高信心
+          - generic [ref=e5494]:
+            - button "收藏" [ref=e5495]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e5496]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e5497]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e5498]:
+              - img
+              - text: 聯繫
+        - generic [ref=e5499]:
+          - generic [ref=e5500]:
+            - generic [ref=e5501]:
+              - img [ref=e5502]
+              - generic [ref=e5506]: 19 張照片
+            - button [ref=e5507]:
+              - img
+          - generic [ref=e5509]:
+            - generic [ref=e5510]:
+              - generic [ref=e5511]:
+                - generic [ref=e5512]: ⚠️ 61天
+                - generic [ref=e5513]: 蘆竹區
+              - heading "【蘆竹區】捷運共構宅 1房2廳" [level=3] [ref=e5514]
+            - generic [ref=e5515]: "38"
+          - generic [ref=e5516]:
+            - generic [ref=e5518]:
+              - img [ref=e5519]
+              - generic [ref=e5522]: "推論地址: 桃園市蘆竹區中正路321號18樓"
+            - generic [ref=e5523]:
+              - generic [ref=e5524]: 27.9坪
+              - generic [ref=e5525]: ·
+              - generic [ref=e5526]: 17年屋齡
+              - generic [ref=e5527]: ·
+              - generic [ref=e5528]: 18F/21F
+              - generic [ref=e5529]: ·
+              - generic [ref=e5530]: 1房2廳2衛
+            - generic [ref=e5531]:
+              - generic [ref=e5532]:
+                - paragraph [ref=e5533]: 開價
+                - paragraph [ref=e5534]: 1,326萬
+                - paragraph [ref=e5535]: 47.6 萬/坪
+              - generic [ref=e5536]:
+                - paragraph [ref=e5537]: ML預測
+                - paragraph [ref=e5538]: 1,467萬
+                - paragraph [ref=e5539]: 52.6 萬/坪
+            - generic [ref=e5540]:
+              - generic [ref=e5541]:
+                - paragraph [ref=e5542]: "差價: -141萬 (-9.6%)"
+                - paragraph [ref=e5543]: ✓ 低於行情
+              - generic [ref=e5544]:
+                - generic [ref=e5545]: A
+                - paragraph [ref=e5546]: 高信心
+          - generic [ref=e5547]:
+            - button "收藏" [ref=e5548]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e5549]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e5550]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e5551]:
+              - img
+              - text: 聯繫
+        - generic [ref=e5552]:
+          - generic [ref=e5553]:
+            - generic [ref=e5554]:
+              - img [ref=e5555]
+              - generic [ref=e5559]: 14 張照片
+            - button [ref=e5560]:
+              - img
+          - generic [ref=e5562]:
+            - generic [ref=e5563]:
+              - generic [ref=e5564]:
+                - generic [ref=e5565]: ⏰ 37天
+                - generic [ref=e5566]: 八德區
+              - heading "【八德區】水岸第一排 3房1廳" [level=3] [ref=e5567]
+            - generic [ref=e5568]: "36"
+          - generic [ref=e5569]:
+            - generic [ref=e5570]:
+              - generic [ref=e5571]:
+                - img [ref=e5572]
+                - generic [ref=e5575]: "推論地址: 桃園市八德區中正路30號16樓"
+              - generic [ref=e5576]:
+                - img [ref=e5577]
+                - generic [ref=e5581]: "推論社區: 世紀大廈"
+            - generic [ref=e5582]:
+              - generic [ref=e5583]: 67.3坪
+              - generic [ref=e5584]: ·
+              - generic [ref=e5585]: 48年屋齡
+              - generic [ref=e5586]: ·
+              - generic [ref=e5587]: 16F/17F
+              - generic [ref=e5588]: ·
+              - generic [ref=e5589]: 3房1廳3衛
+            - generic [ref=e5590]:
+              - generic [ref=e5591]:
+                - paragraph [ref=e5592]: 開價
+                - paragraph [ref=e5593]: 1,513萬
+                - paragraph [ref=e5594]: 22.5 萬/坪
+              - generic [ref=e5595]:
+                - paragraph [ref=e5596]: ML預測
+                - paragraph [ref=e5597]: 1,551萬
+                - paragraph [ref=e5598]: 23.0 萬/坪
+            - generic [ref=e5599]:
+              - generic [ref=e5600]:
+                - paragraph [ref=e5601]: "差價: -38萬 (-2.5%)"
+                - paragraph [ref=e5602]: 符合行情
+              - generic [ref=e5603]:
+                - generic [ref=e5604]: A
+                - paragraph [ref=e5605]: 高信心
+          - generic [ref=e5606]:
+            - button "收藏" [ref=e5607]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e5608]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e5609]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e5610]:
+              - img
+              - text: 聯繫
+        - generic [ref=e5611]:
+          - generic [ref=e5612]:
+            - generic [ref=e5613]:
+              - img [ref=e5614]
+              - generic [ref=e5618]: 12 張照片
+            - button [ref=e5619]:
+              - img
+          - generic [ref=e5621]:
+            - generic [ref=e5622]:
+              - generic [ref=e5623]:
+                - generic [ref=e5624]: ⏰ 34天
+                - generic [ref=e5625]: 八德區
+              - heading "【八德區】精裝修3房近捷運 2房1廳" [level=3] [ref=e5626]
+            - generic [ref=e5627]: "36"
+          - generic [ref=e5628]:
+            - generic [ref=e5629]:
+              - generic [ref=e5630]:
+                - img [ref=e5631]
+                - generic [ref=e5634]: "推論地址: 桃園市八德區中正路150號2樓"
+              - generic [ref=e5635]:
+                - img [ref=e5636]
+                - generic [ref=e5640]: "推論社區: 世紀花園"
+            - generic [ref=e5641]:
+              - generic [ref=e5642]: 35.0坪
+              - generic [ref=e5643]: ·
+              - generic [ref=e5644]: 32年屋齡
+              - generic [ref=e5645]: ·
+              - generic [ref=e5646]: 2F/22F
+              - generic [ref=e5647]: ·
+              - generic [ref=e5648]: 2房1廳3衛
+            - generic [ref=e5649]:
+              - generic [ref=e5650]:
+                - paragraph [ref=e5651]: 開價
+                - paragraph [ref=e5652]: 1,493萬
+                - paragraph [ref=e5653]: 42.6 萬/坪
+              - generic [ref=e5654]:
+                - paragraph [ref=e5655]: ML預測
+                - paragraph [ref=e5656]: 1,710萬
+                - paragraph [ref=e5657]: 48.8 萬/坪
+            - generic [ref=e5658]:
+              - generic [ref=e5659]:
+                - paragraph [ref=e5660]: "差價: -217萬 (-12.7%)"
+                - paragraph [ref=e5661]: ✓ 低於行情
+              - generic [ref=e5662]:
+                - generic [ref=e5663]: A
+                - paragraph [ref=e5664]: 高信心
+          - generic [ref=e5665]:
+            - button "收藏" [ref=e5666]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e5667]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e5668]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e5669]:
+              - img
+              - text: 聯繫
+        - generic [ref=e3396]:
+          - generic [ref=e3397]:
+            - generic [ref=e3398]:
+              - img [ref=e3399]
+              - generic [ref=e3403]: 5 張照片
+            - button [ref=e3404]:
+              - img
+          - generic [ref=e3406]:
+            - generic [ref=e3407]:
+              - generic [ref=e3408]:
+                - generic [ref=e3409]: ⚠️ 79天
+                - generic [ref=e3410]: 中壢區
+              - heading "【中壢區】學區首選透天 3房1廳" [level=3] [ref=e3411]
+            - generic [ref=e3412]: "35"
+          - generic [ref=e3413]:
+            - generic [ref=e3415]:
+              - img [ref=e3416]
+              - generic [ref=e3419]: "推論地址: 桃園市中壢區中正路477號4樓"
+            - generic [ref=e3420]:
+              - generic [ref=e3421]: 78.6坪
+              - generic [ref=e3422]: ·
+              - generic [ref=e3423]: 48年屋齡
+              - generic [ref=e3424]: ·
+              - generic [ref=e3425]: 4F/21F
+              - generic [ref=e3426]: ·
+              - generic [ref=e3427]: 3房1廳1衛
+            - generic [ref=e3428]:
+              - generic [ref=e3429]:
+                - paragraph [ref=e3430]: 開價
+                - paragraph [ref=e3431]: 1,830萬
+                - paragraph [ref=e3432]: 23.3 萬/坪
+              - generic [ref=e3433]:
+                - paragraph [ref=e3434]: ML預測
+                - paragraph [ref=e3435]: 1,818萬
+                - paragraph [ref=e3436]: 23.1 萬/坪
+            - generic [ref=e3437]:
+              - generic [ref=e3438]:
+                - paragraph [ref=e3439]: "差價: +12萬 (+0.7%)"
+                - paragraph [ref=e3440]: 符合行情
+              - generic [ref=e3441]:
+                - generic [ref=e3442]: A
+                - paragraph [ref=e3443]: 高信心
+          - generic [ref=e3444]:
+            - button "收藏" [ref=e3445]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e3446]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e3447]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e3448]:
+              - img
+              - text: 聯繫
+        - generic [ref=e5670]:
+          - generic [ref=e5671]:
+            - generic [ref=e5672]:
+              - img [ref=e5673]
+              - generic [ref=e5677]: 9 張照片
+            - button [ref=e5678]:
+              - img
+          - generic [ref=e5680]:
+            - generic [ref=e5681]:
+              - generic [ref=e5682]:
+                - generic [ref=e5683]: ⏰ 58天
+                - generic [ref=e5684]: 觀音區
+              - heading "【觀音區】全新裝潢屋 2房1廳" [level=3] [ref=e5685]
+            - generic [ref=e5686]: "34"
+          - generic [ref=e5687]:
+            - generic [ref=e5689]:
+              - img [ref=e5690]
+              - generic [ref=e5693]: "推論地址: 桃園市觀音區中正路164號5樓"
+            - generic [ref=e5694]:
+              - generic [ref=e5695]: 63.0坪
+              - generic [ref=e5696]: ·
+              - generic [ref=e5697]: 27年屋齡
+              - generic [ref=e5698]: ·
+              - generic [ref=e5699]: 5F/11F
+              - generic [ref=e5700]: ·
+              - generic [ref=e5701]: 2房1廳1衛
+            - generic [ref=e5702]:
+              - generic [ref=e5703]:
+                - paragraph [ref=e5704]: 開價
+                - paragraph [ref=e5705]: 2,032萬
+                - paragraph [ref=e5706]: 32.2 萬/坪
+              - generic [ref=e5707]:
+                - paragraph [ref=e5708]: ML預測
+                - paragraph [ref=e5709]: 2,117萬
+                - paragraph [ref=e5710]: 33.6 萬/坪
+            - generic [ref=e5711]:
+              - generic [ref=e5712]:
+                - paragraph [ref=e5713]: "差價: -85萬 (-4.0%)"
+                - paragraph [ref=e5714]: 符合行情
+              - generic [ref=e5715]:
+                - generic [ref=e5716]: C
+                - paragraph [ref=e5717]: 參考用
+          - generic [ref=e5718]:
+            - button "收藏" [ref=e5719]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e5720]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e5721]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e5722]:
+              - img
+              - text: 聯繫
+        - generic [ref=e2921]:
+          - generic [ref=e2922]:
+            - generic [ref=e2923]:
+              - img [ref=e2924]
+              - generic [ref=e2928]: 20 張照片
+            - button [ref=e2929]:
+              - img
+          - generic [ref=e2931]:
+            - generic [ref=e2932]:
+              - generic [ref=e2933]:
+                - generic [ref=e2934]: 🕒 18天
+                - generic [ref=e2935]: 桃園區
+              - heading "【桃園區】商圈核心地段 3房2廳" [level=3] [ref=e2936]
+            - generic [ref=e2937]: "34"
+          - generic [ref=e2938]:
+            - generic [ref=e2939]:
+              - generic [ref=e2940]:
+                - img [ref=e2941]
+                - generic [ref=e2944]: "推論地址: 桃園市桃園區中正路298號21樓"
+              - generic [ref=e2945]:
+                - img [ref=e2946]
+                - generic [ref=e2950]: "推論社區: 國泰天闊"
+            - generic [ref=e2951]:
+              - generic [ref=e2952]: 47.6坪
+              - generic [ref=e2953]: ·
+              - generic [ref=e2954]: 49年屋齡
+              - generic [ref=e2955]: ·
+              - generic [ref=e2956]: 21F/22F
+              - generic [ref=e2957]: ·
+              - generic [ref=e2958]: 3房2廳2衛
+            - generic [ref=e2959]:
+              - generic [ref=e2960]:
+                - paragraph [ref=e2961]: 開價
+                - paragraph [ref=e2962]: 1,613萬
+                - paragraph [ref=e2963]: 33.9 萬/坪
+              - generic [ref=e2964]:
+                - paragraph [ref=e2965]: ML預測
+                - paragraph [ref=e2966]: 1,716萬
+                - paragraph [ref=e2967]: 36.1 萬/坪
+            - generic [ref=e2968]:
+              - generic [ref=e2969]:
+                - paragraph [ref=e2970]: "差價: -103萬 (-6.0%)"
+                - paragraph [ref=e2971]: ✓ 低於行情
+              - generic [ref=e2972]:
+                - generic [ref=e2973]: B
+                - paragraph [ref=e2974]: 可信賴
+          - generic [ref=e2975]:
+            - button "收藏" [ref=e2976]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e2977]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e2978]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e2979]:
+              - img
+              - text: 聯繫
+        - generic [ref=e3449]:
+          - generic [ref=e3450]:
+            - generic [ref=e3451]:
+              - img [ref=e3452]
+              - generic [ref=e3456]: 12 張照片
+            - button [ref=e3457]:
+              - img
+          - generic [ref=e3459]:
+            - generic [ref=e3460]:
+              - generic [ref=e3461]:
+                - generic [ref=e3462]: ⚠️ 69天
+                - generic [ref=e3463]: 中壢區
+              - heading "【中壢區】捷運共構宅 5房2廳" [level=3] [ref=e3464]
+            - generic [ref=e3465]: "34"
+          - generic [ref=e3466]:
+            - generic [ref=e3467]:
+              - generic [ref=e3468]:
+                - img [ref=e3469]
+                - generic [ref=e3472]: "推論地址: 桃園市中壢區中正路293號16樓"
+              - generic [ref=e3473]:
+                - img [ref=e3474]
+                - generic [ref=e3478]: "推論社區: 國泰天闊"
+            - generic [ref=e3479]:
+              - generic [ref=e3480]: 38.8坪
+              - generic [ref=e3481]: ·
+              - generic [ref=e3482]: 21年屋齡
+              - generic [ref=e3483]: ·
+              - generic [ref=e3484]: 16F/17F
+              - generic [ref=e3485]: ·
+              - generic [ref=e3486]: 5房2廳2衛
+            - generic [ref=e3487]:
+              - generic [ref=e3488]:
+                - paragraph [ref=e3489]: 開價
+                - paragraph [ref=e3490]: 1,124萬
+                - paragraph [ref=e3491]: 29.0 萬/坪
+              - generic [ref=e3492]:
+                - paragraph [ref=e3493]: ML預測
+                - paragraph [ref=e3494]: 1,085萬
+                - paragraph [ref=e3495]: 28.0 萬/坪
+            - generic [ref=e3496]:
+              - generic [ref=e3497]:
+                - paragraph [ref=e3498]: "差價: +39萬 (+3.6%)"
+                - paragraph [ref=e3499]: 符合行情
+              - generic [ref=e3500]:
+                - generic [ref=e3501]: B
+                - paragraph [ref=e3502]: 可信賴
+          - generic [ref=e3503]:
+            - button "收藏" [ref=e3504]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e3505]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e3506]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e3507]:
+              - img
+              - text: 聯繫
+        - generic [ref=e5723]:
+          - generic [ref=e5724]:
+            - generic [ref=e5725]:
+              - img [ref=e5726]
+              - generic [ref=e5730]: 2 張照片
+            - button [ref=e5731]:
+              - img
+          - generic [ref=e5733]:
+            - generic [ref=e5734]:
+              - generic [ref=e5735]:
+                - generic [ref=e5736]: 🕒 25天
+                - generic [ref=e5737]: 八德區
+              - heading "【八德區】近公園景觀宅 3房1廳" [level=3] [ref=e5738]
+            - generic [ref=e5739]: "31"
+          - generic [ref=e5740]:
+            - generic [ref=e5741]:
+              - generic [ref=e5742]:
+                - img [ref=e5743]
+                - generic [ref=e5746]: "推論地址: 桃園市八德區中正路83號2樓"
+              - generic [ref=e5747]:
+                - img [ref=e5748]
+                - generic [ref=e5752]: "推論社區: 世紀首府"
+            - generic [ref=e5753]:
+              - generic [ref=e5754]: 16.1坪
+              - generic [ref=e5755]: ·
+              - generic [ref=e5756]: 32年屋齡
+              - generic [ref=e5757]: ·
+              - generic [ref=e5758]: 2F/19F
+              - generic [ref=e5759]: ·
+              - generic [ref=e5760]: 3房1廳1衛
+            - generic [ref=e5761]:
+              - generic [ref=e5762]:
+                - paragraph [ref=e5763]: 開價
+                - paragraph [ref=e5764]: 504萬
+                - paragraph [ref=e5765]: 31.4 萬/坪
+              - generic [ref=e5766]:
+                - paragraph [ref=e5767]: ML預測
+                - paragraph [ref=e5768]: 465萬
+                - paragraph [ref=e5769]: 28.9 萬/坪
+            - generic [ref=e5770]:
+              - generic [ref=e5771]:
+                - paragraph [ref=e5772]: "差價: +39萬 (+8.4%)"
+                - paragraph [ref=e5773]: 高於行情
+              - generic [ref=e5774]:
+                - generic [ref=e5775]: A
+                - paragraph [ref=e5776]: 高信心
+          - generic [ref=e5777]:
+            - button "收藏" [ref=e5778]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e5779]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e5780]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e5781]:
+              - img
+              - text: 聯繫
+        - generic [ref=e5782]:
+          - generic [ref=e5783]:
+            - generic [ref=e5784]:
+              - img [ref=e5785]
+              - generic [ref=e5789]: 6 張照片
+            - button [ref=e5790]:
+              - img
+          - generic [ref=e5792]:
+            - generic [ref=e5793]:
+              - generic [ref=e5794]:
+                - generic [ref=e5795]: ⚠️ 85天
+                - generic [ref=e5796]: 大溪區
+              - heading "【大溪區】捷運共構宅 5房1廳" [level=3] [ref=e5797]
+            - generic [ref=e5798]: "30"
+          - generic [ref=e5799]:
+            - generic [ref=e5800]:
+              - generic [ref=e5801]:
+                - img [ref=e5802]
+                - generic [ref=e5805]: "推論地址: 桃園市大溪區中正路294號3樓"
+              - generic [ref=e5806]:
+                - img [ref=e5807]
+                - generic [ref=e5811]: "推論社區: 世紀花園"
+            - generic [ref=e5812]:
+              - generic [ref=e5813]: 21.0坪
+              - generic [ref=e5814]: ·
+              - generic [ref=e5815]: 44年屋齡
+              - generic [ref=e5816]: ·
+              - generic [ref=e5817]: 3F/14F
+              - generic [ref=e5818]: ·
+              - generic [ref=e5819]: 5房1廳3衛
+            - generic [ref=e5820]:
+              - generic [ref=e5821]:
+                - paragraph [ref=e5822]: 開價
+                - paragraph [ref=e5823]: 739萬
+                - paragraph [ref=e5824]: 35.1 萬/坪
+              - generic [ref=e5825]:
+                - paragraph [ref=e5826]: ML預測
+                - paragraph [ref=e5827]: 793萬
+                - paragraph [ref=e5828]: 37.7 萬/坪
+            - generic [ref=e5829]:
+              - generic [ref=e5830]:
+                - paragraph [ref=e5831]: "差價: -54萬 (-6.8%)"
+                - paragraph [ref=e5832]: ✓ 低於行情
+              - generic [ref=e5833]:
+                - generic [ref=e5834]: A
+                - paragraph [ref=e5835]: 高信心
+          - generic [ref=e5836]:
+            - button "收藏" [ref=e5837]:
+              - img
+              - text: 收藏
+            - button "地圖" [ref=e5838]:
+              - img
+              - text: 地圖
+            - button "詳情" [ref=e5839]:
+              - img
+              - text: 詳情
+            - button "聯繫" [ref=e5840]:
+              - img
+              - text: 聯繫

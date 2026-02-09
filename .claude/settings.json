@@ -1,0 +1,21 @@
+{
+  "$schema": "https://claude.ai/code/settings.schema.json",
+  "hooks": {
+    "Setup": [
+      {
+        "command": "python .deps/scripts/deps_check.py --session-start",
+        "description": "Run dependency check at session start"
+      }
+    ],
+    "Stop": [
+      {
+        "command": "python .deps/scripts/deps_check.py --session-end",
+        "description": "Run final dependency validation before session ends"
+      }
+    ]
+  },
+  "permissions": {},
+  "preferences": {
+    "autoCompact": true
+  }
+}

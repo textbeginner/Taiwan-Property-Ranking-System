@@ -1,0 +1,328 @@
+# =============================================================================
+# Pre-commit Configuration
+# Taiwan Property Ranking System
+# =============================================================================
+#
+# Installation:
+#   pip install pre-commit
+#   pre-commit install
+#   pre-commit install --hook-type commit-msg
+#
+# Usage:
+#   pre-commit run --all-files    # Run on all files
+#   pre-commit run                # Run on staged files
+#   pre-commit autoupdate         # Update hook versions
+#
+# =============================================================================
+
+# Minimum pre-commit version
+minimum_pre_commit_version: "3.0.0"
+
+# Default settings for all hooks
+default_stages: [commit]
+default_language_version:
+  python: python3.11
+
+# Fail fast - stop on first failure
+fail_fast: false
+
+# Repository definitions
+repos:
+  # ===========================================================================
+  # General Hooks
+  # ===========================================================================
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.5.0
+    hooks:
+      # Filesystem checks
+      - id: check-added-large-files
+        args: ["--maxkb=1000"]
+        name: Check for large files (>1MB)
+
+      - id: check-case-conflict
+        name: Check for case conflicts
+
+      - id: check-merge-conflict
+        name: Check for merge conflicts
+
+      - id: check-symlinks
+        name: Check for broken symlinks
+
+      # File content checks
+      - id: trailing-whitespace
+        name: Fix trailing whitespace
+        args: [--markdown-linebreak-ext=md]
+
+      - id: end-of-file-fixer
+        name: Fix end of file
+
+      - id: mixed-line-ending
+        name: Fix mixed line endings
+        args: [--fix=lf]
+
+      # File format validation
+      - id: check-yaml
+        name: Validate YAML
+        args: [--unsafe]
+
+      - id: check-json
+        name: Validate JSON
+
+      - id: check-toml
+        name: Validate TOML
+
+      - id: check-xml
+        name: Validate XML
+
+      # Python specific
+      - id: check-ast
+        name: Check Python AST
+
+      - id: check-docstring-first
+        name: Check docstring placement
+
+      - id: debug-statements
+        name: Check for debug statements
+
+      - id: fix-byte-order-marker
+        name: Fix byte order marker
+
+      # Security
+      - id: detect-private-key
+        name: Detect private keys
+
+      # Git
+      - id: no-commit-to-branch
+        name: Prevent commits to main/master
+        args: [--branch, main, --branch, master]
+
+  # ===========================================================================
+  # Python: Ruff (Linting & Formatting)
+  # ===========================================================================
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.3.0
+    hooks:
+      # Linting
+      - id: ruff
+        name: Ruff linting
+        args: [--fix, --exit-non-zero-on-fix]
+        types_or: [python, pyi]
+
+      # Formatting
+      - id: ruff-format
+        name: Ruff formatting
+        types_or: [python, pyi]
+
+  # ===========================================================================
+  # Python: Type Checking (mypy)
+  # ===========================================================================
+  - repo: https://github.com/pre-commit/mirrors-mypy
+    rev: v1.8.0
+    hooks:
+      - id: mypy
+        name: Mypy type checking
+        args: [--config-file=pyproject.toml]
+        additional_dependencies:
+          - pandas-stubs>=2.0.0
+          - types-requests>=2.31.0
+          - pydantic>=2.0.0
+        exclude: ^tests/
+
+  # ===========================================================================
+  # Python: Security (Bandit)
+  # ===========================================================================
+  - repo: https://github.com/PyCQA/bandit
+    rev: 1.7.7
+    hooks:
+      - id: bandit
+        name: Bandit security check
+        args: [-c, pyproject.toml, -r, src/]
+        additional_dependencies: ["bandit[toml]"]
+        exclude: ^tests/
+
+  # ===========================================================================
+  # Python: Docstrings (pydocstyle)
+  # ===========================================================================
+  - repo: https://github.com/PyCQA/pydocstyle
+    rev: 6.3.0
+    hooks:
+      - id: pydocstyle
+        name: Pydocstyle docstring check
+        args: [--convention=google]
+        additional_dependencies: [tomli]
+        exclude: ^tests/
+
+  # ===========================================================================
+  # Secrets Detection
+  # ===========================================================================
+  - repo: https://github.com/Yelp/detect-secrets
+    rev: v1.4.0
+    hooks:
+      - id: detect-secrets
+        name: Detect secrets
+        args: [--baseline, .secrets.baseline]
+        exclude: package-lock\.json|pnpm-lock\.yaml
+
+  # ===========================================================================
+  # Markdown
+  # ===========================================================================
+  - repo: https://github.com/igorshubovych/markdownlint-cli
+    rev: v0.39.0
+    hooks:
+      - id: markdownlint
+        name: Markdown lint
+        args: [--fix, --disable, MD013, MD033, MD041, --]
+
+  # ===========================================================================
+  # TypeScript/JavaScript (Frontend)
+  # ===========================================================================
+  - repo: local
+    hooks:
+      # ESLint
+      - id: eslint
+        name: ESLint
+        entry: bash -c 'cd frontend && pnpm lint'
+        language: system
+        types: [file]
+        files: ^frontend/.*\.(ts|tsx|js|jsx)$
+        pass_filenames: false
+
+      # TypeScript type check
+      - id: tsc
+        name: TypeScript check
+        entry: bash -c 'cd frontend && pnpm tsc --noEmit'
+        language: system
+        types: [file]
+        files: ^frontend/.*\.(ts|tsx)$
+        pass_filenames: false
+
+  # ===========================================================================
+  # Custom Project Hooks
+  # ===========================================================================
+  - repo: local
+    hooks:
+      # Check file length (Python files < 500 lines)
+      - id: check-file-length
+        name: Check Python file length (<500 lines)
+        entry: python -c "
+import sys
+for f in sys.argv[1:]:
+    with open(f) as file:
+        lines = len(file.readlines())
+        if lines > 500:
+            print(f'{f}: {lines} lines (max 500)')
+            sys.exit(1)
+"
+        language: system
+        types: [python]
+        exclude: ^tests/
+
+      # Verify critical constants
+      - id: check-constants
+        name: Verify critical constants
+        entry: python -c "
+import sys
+import re
+
+PING_TO_SQM = 3.30579
+WAN = 10000
+
+for f in sys.argv[1:]:
+    with open(f) as file:
+        content = file.read()
+
+        # Check for incorrect PING_TO_SQM
+        ping_matches = re.findall(r'PING_TO_SQM\s*=\s*([0-9.]+)', content)
+        for match in ping_matches:
+            if abs(float(match) - PING_TO_SQM) > 0.00001:
+                print(f'{f}: PING_TO_SQM should be {PING_TO_SQM}, found {match}')
+                sys.exit(1)
+
+        # Check for incorrect WAN
+        wan_matches = re.findall(r'WAN\s*=\s*([0-9]+)', content)
+        for match in wan_matches:
+            if int(match) != WAN:
+                print(f'{f}: WAN should be {WAN}, found {match}')
+                sys.exit(1)
+"
+        language: system
+        types: [python]
+
+      # Check for datetime.now() in ML code (time leakage)
+      - id: no-datetime-now-in-ml
+        name: No datetime.now() in ML code
+        entry: python -c "
+import sys
+import re
+
+for f in sys.argv[1:]:
+    if '/ml/' in f or 'ml_' in f:
+        with open(f) as file:
+            content = file.read()
+            if 'datetime.now()' in content or 'datetime.utcnow()' in content:
+                print(f'{f}: datetime.now() in ML code may cause time leakage')
+                sys.exit(1)
+"
+        language: system
+        types: [python]
+
+      # Check migration file naming
+      - id: check-migration-naming
+        name: Check migration file naming
+        entry: python -c "
+import sys
+import re
+import os
+
+# Pattern: YYYYMMDD_HHMMSS_description.py
+pattern = r'^\d{8}_\d{6}_[a-z0-9_]+\.py$'
+
+for f in sys.argv[1:]:
+    if '/migrations/' in f:
+        filename = os.path.basename(f)
+        if not re.match(pattern, filename):
+            print(f'{f}: Migration should match YYYYMMDD_HHMMSS_description.py')
+            sys.exit(1)
+"
+        language: system
+        files: migrations/.*\.py$
+
+      # Dependency check reminder
+      - id: deps-reminder
+        name: Dependency check reminder
+        entry: python -c "
+import os
+import sys
+
+if os.path.exists('.deps/PENDING_UPDATES.md'):
+    with open('.deps/PENDING_UPDATES.md') as f:
+        content = f.read()
+        if '##' in content:  # Has pending updates
+            print('Warning: There are pending dependency updates.')
+            print('Run: /deps-check to review.')
+"
+        language: system
+        always_run: true
+        pass_filenames: false
+        verbose: true
+
+  # ===========================================================================
+  # Commit Message
+  # ===========================================================================
+  - repo: https://github.com/commitizen-tools/commitizen
+    rev: v3.14.1
+    hooks:
+      - id: commitizen
+        name: Conventional commit check
+        stages: [commit-msg]
+
+# =============================================================================
+# CI Skip Configuration
+# =============================================================================
+# To skip hooks in CI (if needed), set:
+#   SKIP=eslint,tsc pre-commit run --all-files
+#
+# To skip all hooks for emergency commit:
+#   git commit --no-verify -m "emergency fix"
+#   (Use sparingly and document why)
+# =============================================================================
