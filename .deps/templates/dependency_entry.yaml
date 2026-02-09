@@ -1,0 +1,93 @@
+# Template for adding new dependency entries to DEPENDENCIES.yaml
+# Copy the relevant sections and fill in your values
+
+# ============================================================
+# NODE TEMPLATE
+# Add to the 'nodes' section of DEPENDENCIES.yaml
+# ============================================================
+
+# - id: unique_identifier          # Required: snake_case, no spaces
+#   path: path/to/file.py          # Required: relative to project root
+#   type: implementation           # Required: one of below
+#   description: "Brief description"  # Required: what this file does
+
+# Node types:
+#   - specification   : Design/spec documents (.md)
+#   - implementation  : Source code (src/)
+#   - test           : Test files (tests/)
+#   - configuration  : Config files (.claude/, etc.)
+#   - documentation  : General docs (docs/)
+#   - data           : Data definitions (rare)
+
+# ============================================================
+# EDGE TEMPLATE
+# Add to the 'edges' section of DEPENDENCIES.yaml
+# ============================================================
+
+# - from: source_node_id           # Required: id of source node
+#   to: target_node_id             # Required: id of target node
+#   type: impl                     # Required: one of below
+#   description: "Relationship"    # Required: why this dependency exists
+#   sections:                      # Optional: specific sections referenced
+#     - "Section 2.1"
+#     - "Section 3.4"
+
+# Edge types:
+#   - spec   : Specification relationship (doc → doc)
+#   - impl   : Implementation of spec (code → doc)
+#   - param  : Parameter synchronization
+#   - test   : Test coverage (test → code)
+#   - config : Configuration reference
+
+# ============================================================
+# PARAMETER TEMPLATE
+# Add to the 'parameters' section of DEPENDENCIES.yaml
+# ============================================================
+
+# PARAMETER_NAME:
+#   value: actual_value            # Required: the expected value
+#   locations:                     # Required: where this appears
+#     - file: path/to/file1.md
+#       section: "Section Name"    # For markdown files
+#     - file: path/to/file2.py
+#       variable: "VARIABLE_NAME"  # For Python files
+
+# ============================================================
+# EXAMPLE: Adding a new Python module
+# ============================================================
+
+# 1. Add node:
+# - id: src_data_loader
+#   path: src/data/loader.py
+#   type: implementation
+#   description: "Data loading utilities for government real estate data"
+
+# 2. Add edges:
+# - from: src_data_loader
+#   to: project_knowledge_base
+#   type: impl
+#   description: "Implements Section 2.2 (Government Data Processing)"
+#   sections:
+#     - "Section 2.2: LvrFilter"
+#     - "Section 2.3: ROC Date Conversion"
+
+# - from: src_data_loader
+#   to: code_templates
+#   type: impl
+#   description: "Based on Template 3 (LvrFilter)"
+
+# ============================================================
+# EXAMPLE: Adding a new test file
+# ============================================================
+
+# 1. Add node:
+# - id: test_data_loader
+#   path: tests/test_data_loader.py
+#   type: test
+#   description: "Tests for data loading utilities"
+
+# 2. Add edge:
+# - from: test_data_loader
+#   to: src_data_loader
+#   type: test
+#   description: "Tests the data loader module"

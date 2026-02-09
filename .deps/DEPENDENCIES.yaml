@@ -1,0 +1,478 @@
+# ============================================================
+# DEPENDENCIES.yaml - Central Dependency Manifest
+# Taiwan Property Ranking System
+# ============================================================
+# This file is the source of truth for all project dependencies.
+# It tracks relationships between documents, code, and parameters.
+# ============================================================
+
+version: "1.1"
+last_updated: "2026-02-09"
+project: "Taiwan Property Ranking System"
+
+# ============================================================
+# NODES: Files and modules being tracked
+# ============================================================
+nodes:
+  # === CORE SPECIFICATION DOCUMENTS ===
+  - id: project_knowledge_base
+    path: PROJECT_KNOWLEDGE_BASE.md
+    type: specification
+    description: "Master specification document - authoritative source for all algorithms and requirements"
+
+  - id: code_templates
+    path: CODE_TEMPLATES.md
+    type: specification
+    description: "Implementation code templates - reference implementations for all major components"
+
+  - id: frozen_features
+    path: FROZEN_FEATURES.md
+    type: specification
+    description: "Deferred features documentation - features postponed for later implementation"
+
+  - id: claude_md
+    path: CLAUDE.md
+    type: configuration
+    description: "Claude Code guidance file - project context and instructions for Claude"
+
+  - id: readme
+    path: README.md
+    type: documentation
+    description: "Project overview and quick start guide"
+
+  - id: user_requirements_analysis
+    path: USER_REQUIREMENTS_ANALYSIS.md
+    type: specification
+    description: "User requirements analysis document"
+
+  # === UI/UX DESIGN DOCUMENTS ===
+  - id: ui_ux_design_plan
+    path: docs/UI_UX_DESIGN_PLAN.md
+    type: specification
+    description: "Comprehensive UI/UX design plan - component specs and layouts"
+
+  - id: design_tokens_typography
+    path: docs/design-tokens/typography.md
+    type: specification
+    description: "Typography design tokens - fonts, sizes, weights"
+
+  - id: design_tokens_colors
+    path: docs/design-tokens/colors.md
+    type: specification
+    description: "Color design tokens - palette, semantic colors"
+
+  - id: design_tokens_spacing
+    path: docs/design-tokens/spacing.md
+    type: specification
+    description: "Spacing design tokens - margins, paddings, grid"
+
+  - id: design_tokens_animation
+    path: docs/design-tokens/animation.md
+    type: specification
+    description: "Animation design tokens - timing, easing, transitions"
+
+  # === CLAUDE CONFIGURATION ===
+  - id: skill_property_knowledge
+    path: .claude/skills/property-ranking-knowledge/SKILL.md
+    type: configuration
+    description: "Reference encyclopedia skill - domain knowledge for guidance"
+
+  # === KNOWLEDGE BASE AGENTS (Reference Material) ===
+  - id: agent_ml_statistics
+    path: .claude/skills/property-ranking-knowledge/agents/ml-statistics/AGENT.md
+    type: documentation
+    description: "ML/Statistics knowledge domain"
+
+  - id: agent_software_engineering
+    path: .claude/skills/property-ranking-knowledge/agents/software-engineering/AGENT.md
+    type: documentation
+    description: "Software engineering knowledge domain"
+
+  - id: agent_data_engineering
+    path: .claude/skills/property-ranking-knowledge/agents/data-engineering/AGENT.md
+    type: documentation
+    description: "Data engineering knowledge domain"
+
+  - id: agent_taiwan_domain
+    path: .claude/skills/property-ranking-knowledge/agents/taiwan-domain/AGENT.md
+    type: documentation
+    description: "Taiwan-specific knowledge domain"
+
+  # === SOURCE CODE (To be created) ===
+  # Uncomment as files are created:
+
+  # - id: src_constants
+  #   path: src/constants.py
+  #   type: implementation
+  #   description: "Project-wide constants and configuration"
+
+  # - id: src_scraper_main
+  #   path: src/scraper/main.py
+  #   type: implementation
+  #   description: "591 web scraper main module"
+
+  # - id: src_ml_ensemble
+  #   path: src/ml/ensemble.py
+  #   type: implementation
+  #   description: "Stacking ensemble ML model"
+
+  # - id: src_ml_multiscope
+  #   path: src/ml/multiscope.py
+  #   type: implementation
+  #   description: "Multi-scope estimator with Nadaraya-Watson kernel"
+
+  # - id: src_investment_analysis
+  #   path: src/investment/analysis.py
+  #   type: implementation
+  #   description: "Investment analysis and bargaining rate estimation"
+
+  # - id: src_ranking
+  #   path: src/ranking/ranker.py
+  #   type: implementation
+  #   description: "Property ranking system"
+
+# ============================================================
+# EDGES: Relationships between nodes
+# ============================================================
+edges:
+  # === SPECIFICATION DEPENDENCIES ===
+
+  # CODE_TEMPLATES.md depends on PROJECT_KNOWLEDGE_BASE.md
+  - from: code_templates
+    to: project_knowledge_base
+    type: spec
+    description: "Templates implement algorithms defined in knowledge base"
+    sections:
+      - "Section 2: Data Collection System"
+      - "Section 3: Machine Learning System"
+      - "Section 4: Investment Analysis"
+      - "Section 5: Ranking System"
+      - "Section 6: Critical Constants"
+
+  # CLAUDE.md depends on PROJECT_KNOWLEDGE_BASE.md
+  - from: claude_md
+    to: project_knowledge_base
+    type: param
+    description: "CLAUDE.md constants and architecture must match knowledge base"
+    parameters:
+      - PING_TO_SQM
+      - WAN
+      - QUALITY_GRADES
+      - URGENCY_THRESHOLDS
+      - SCOPE_WEIGHTS
+
+  # FROZEN_FEATURES.md depends on PROJECT_KNOWLEDGE_BASE.md
+  - from: frozen_features
+    to: project_knowledge_base
+    type: spec
+    description: "Frozen features extracted from knowledge base Section 4.3"
+    sections:
+      - "Section 4.3.1: Taiwan Property Tax"
+      - "Section 4.3.2: Rental Yield"
+      - "Section 4.3.3: Flip Profit"
+
+  # README depends on CLAUDE.md for project overview
+  - from: readme
+    to: claude_md
+    type: spec
+    description: "README summarizes project info from CLAUDE.md"
+
+  # Skill depends on knowledge base
+  - from: skill_property_knowledge
+    to: project_knowledge_base
+    type: spec
+    description: "Skill provides reference for knowledge base concepts"
+
+  # === AGENT DEPENDENCIES ===
+
+  # ML agent provides reference for ML sections
+  - from: agent_ml_statistics
+    to: project_knowledge_base
+    type: spec
+    description: "Provides ML/statistics reference for Section 3"
+    sections:
+      - "Section 3: Machine Learning System"
+
+  # Taiwan domain agent provides reference for Taiwan-specific content
+  - from: agent_taiwan_domain
+    to: project_knowledge_base
+    type: spec
+    description: "Provides Taiwan-specific reference for data formats and conventions"
+    sections:
+      - "Section 2: Data Collection (ROC dates, Chinese parsing)"
+      - "Section 6: Critical Constants (PING_TO_SQM)"
+
+  # === UI/UX DESIGN DEPENDENCIES ===
+
+  # UI_UX_DESIGN_PLAN depends on PROJECT_KNOWLEDGE_BASE
+  - from: ui_ux_design_plan
+    to: project_knowledge_base
+    type: spec
+    description: "UI components align with backend algorithms"
+    sections:
+      - "Section 2.4: Multi-Source Architecture"
+      - "Section 3: Machine Learning System"
+      - "Section 4: Investment Analysis"
+
+  # UI_UX_DESIGN_PLAN depends on USER_REQUIREMENTS_ANALYSIS
+  - from: ui_ux_design_plan
+    to: user_requirements_analysis
+    type: spec
+    description: "UI design implements user requirements"
+
+  # Design tokens extracted from UI_UX_DESIGN_PLAN
+  - from: design_tokens_typography
+    to: ui_ux_design_plan
+    type: spec
+    description: "Typography tokens extracted from Section 3"
+
+  - from: design_tokens_colors
+    to: ui_ux_design_plan
+    type: spec
+    description: "Color tokens extracted from Section 4"
+
+  - from: design_tokens_spacing
+    to: ui_ux_design_plan
+    type: spec
+    description: "Spacing tokens extracted from Section 5"
+
+  - from: design_tokens_animation
+    to: ui_ux_design_plan
+    type: spec
+    description: "Animation tokens extracted from Section 8"
+
+  # === FUTURE CODE DEPENDENCIES ===
+  # Uncomment as code is developed:
+
+  # - from: src_constants
+  #   to: project_knowledge_base
+  #   type: impl
+  #   description: "Implements constants from Section 6"
+
+  # - from: src_scraper_main
+  #   to: project_knowledge_base
+  #   type: impl
+  #   description: "Implements Section 2.1 (591 Scraper)"
+
+  # - from: src_scraper_main
+  #   to: code_templates
+  #   type: impl
+  #   description: "Based on Template 1-4 (Scraper templates)"
+
+  # - from: src_ml_ensemble
+  #   to: project_knowledge_base
+  #   type: impl
+  #   description: "Implements Section 3.1 (Stacking Ensemble)"
+
+  # - from: src_ml_ensemble
+  #   to: code_templates
+  #   type: impl
+  #   description: "Based on Template 8 (Ensemble training)"
+
+# ============================================================
+# PARAMETERS: Values that must be synchronized across files
+# ============================================================
+parameters:
+  PING_TO_SQM:
+    value: 3.30579
+    description: "Conversion factor: 1 坪 = 3.30579 m²"
+    locations:
+      - file: PROJECT_KNOWLEDGE_BASE.md
+        section: "Section 6: Critical Constants"
+      - file: CLAUDE.md
+        section: "Critical Constants"
+      # Future:
+      # - file: src/constants.py
+      #   variable: "PING_TO_SQM"
+
+  WAN:
+    value: 10000
+    description: "Currency unit: 1 萬 = 10,000 TWD"
+    locations:
+      - file: PROJECT_KNOWLEDGE_BASE.md
+        section: "Section 6: Critical Constants"
+      - file: CLAUDE.md
+        section: "Critical Constants"
+
+  URGENCY_FRESH:
+    value: 7
+    description: "Days on market threshold: Fresh listing"
+    locations:
+      - file: PROJECT_KNOWLEDGE_BASE.md
+        section: "Section 6: Critical Constants"
+      - file: CLAUDE.md
+        section: "Critical Constants"
+
+  URGENCY_NORMAL:
+    value: 30
+    description: "Days on market threshold: Normal sales period"
+    locations:
+      - file: PROJECT_KNOWLEDGE_BASE.md
+        section: "Section 6: Critical Constants"
+      - file: CLAUDE.md
+        section: "Critical Constants"
+
+  URGENCY_AGING:
+    value: 60
+    description: "Days on market threshold: Getting anxious"
+    locations:
+      - file: PROJECT_KNOWLEDGE_BASE.md
+        section: "Section 6: Critical Constants"
+      - file: CLAUDE.md
+        section: "Critical Constants"
+
+  URGENCY_STALE:
+    value: 90
+    description: "Days on market threshold: Desperate seller (90+ days)"
+    locations:
+      - file: PROJECT_KNOWLEDGE_BASE.md
+        section: "Section 6: Critical Constants"
+      - file: CLAUDE.md
+        section: "Critical Constants"
+
+  QUALITY_GRADE_A:
+    value:
+      n_eff: 30
+      span_days: 180
+    description: "Grade A quality threshold - highly reliable"
+    locations:
+      - file: PROJECT_KNOWLEDGE_BASE.md
+        section: "Section 3.3.5: Quality Grades"
+      - file: CLAUDE.md
+        section: "Critical Constants"
+
+  QUALITY_GRADE_B:
+    value:
+      n_eff: 15
+      span_days: 90
+    description: "Grade B quality threshold - reliable"
+    locations:
+      - file: PROJECT_KNOWLEDGE_BASE.md
+        section: "Section 3.3.5: Quality Grades"
+      - file: CLAUDE.md
+        section: "Critical Constants"
+
+  QUALITY_GRADE_C:
+    value:
+      n_eff: 5
+      span_days: 30
+    description: "Grade C quality threshold - reference only"
+    locations:
+      - file: PROJECT_KNOWLEDGE_BASE.md
+        section: "Section 3.3.5: Quality Grades"
+      - file: CLAUDE.md
+        section: "Critical Constants"
+
+  # Multi-Source Platform Reliability Scores
+  PLATFORM_RELIABILITY_591:
+    value: 0.90
+    description: "591 platform base reliability score"
+    locations:
+      - file: PROJECT_KNOWLEDGE_BASE.md
+        section: "Section 2.4.5: CrossPlatformPriceReconciler"
+      - file: CLAUDE.md
+        section: "Multi-Source Platform Convention"
+
+  PLATFORM_RELIABILITY_RAKUYA:
+    value: 0.85
+    description: "Rakuya platform base reliability score"
+    locations:
+      - file: PROJECT_KNOWLEDGE_BASE.md
+        section: "Section 2.4.5: CrossPlatformPriceReconciler"
+      - file: CLAUDE.md
+        section: "Multi-Source Platform Convention"
+
+  PLATFORM_RELIABILITY_LEJU:
+    value: 0.80
+    description: "LeJu platform base reliability score"
+    locations:
+      - file: PROJECT_KNOWLEDGE_BASE.md
+        section: "Section 2.4.5: CrossPlatformPriceReconciler"
+      - file: CLAUDE.md
+        section: "Multi-Source Platform Convention"
+
+  # Price Reconciliation Thresholds
+  VARIANCE_THRESHOLD_CONSISTENT:
+    value: 0.03
+    description: "Price variance threshold for CONSISTENT status (<3%)"
+    locations:
+      - file: PROJECT_KNOWLEDGE_BASE.md
+        section: "Section 2.4.5: CrossPlatformPriceReconciler"
+      - file: CLAUDE.md
+        section: "Cross-Platform Price Reconciliation"
+
+  VARIANCE_THRESHOLD_CONFLICT:
+    value: 0.15
+    description: "Price variance threshold for CONFLICT status (>15%)"
+    locations:
+      - file: PROJECT_KNOWLEDGE_BASE.md
+        section: "Section 2.4.5: CrossPlatformPriceReconciler"
+      - file: CLAUDE.md
+        section: "Cross-Platform Price Reconciliation"
+
+# ============================================================
+# AUTO-TRACKING: Patterns for detecting new files
+# ============================================================
+auto_tracking:
+  enabled: true
+
+  patterns:
+    # Python source files
+    - pattern: "src/**/*.py"
+      type: implementation
+      suggest_edges_to:
+        - project_knowledge_base
+        - code_templates
+
+    # Test files
+    - pattern: "tests/**/*.py"
+      type: test
+      suggest_edges_to:
+        - corresponding_source  # Special: links to src/ equivalent
+
+    # Documentation
+    - pattern: "docs/**/*.md"
+      type: documentation
+      suggest_edges_to:
+        - project_knowledge_base
+
+    # Root markdown files
+    - pattern: "*.md"
+      type: documentation
+      suggest_edges_to:
+        - claude_md
+
+    # Claude configuration
+    - pattern: ".claude/**/*.md"
+      type: configuration
+      suggest_edges_to:
+        - claude_md
+
+  # Files/patterns to ignore (never suggest tracking)
+  ignore:
+    - "**/__pycache__/**"
+    - "**/*.pyc"
+    - "**/*.pyo"
+    - "**/node_modules/**"
+    - "**/.git/**"
+    - "**/.venv/**"
+    - "**/.env"
+    - "data/**"
+    - "models/**/*.joblib"
+    - "models/**/*.pkl"
+    - "**/*.db"
+    - "**/*.db-wal"
+    - "**/*.db-shm"
+    - ".deps/**"  # Don't track the tracking system itself
+
+# ============================================================
+# METADATA
+# ============================================================
+metadata:
+  created: "2026-02-08"
+  created_by: "Dependencies Check System initialization"
+  schema_version: "1.0"
+  notes:
+    - "Source of truth for all project dependencies"
+    - "Edit this file to add/modify dependencies"
+    - "Run /deps-visualize after major changes"

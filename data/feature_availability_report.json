@@ -1,0 +1,347 @@
+{
+  "timestamp": "2026-02-09T16:19:43.406714",
+  "source_listings": {
+    "total_properties": 61,
+    "average_availability_score": 0.846,
+    "ml_ready_count": 55,
+    "ml_ready_percentage": 90.2,
+    "features": {
+      "building_area": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "building_area_ping": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "building_area_m2": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "district": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "building_type": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "building_type_encoded": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "is_apartment_building": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "is_apartment": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "is_townhouse": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "is_villa": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "is_studio": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "floor": {
+        "count": 45,
+        "percentage": 73.8
+      },
+      "total_floors": {
+        "count": 45,
+        "percentage": 73.8
+      },
+      "floor_ratio": {
+        "count": 45,
+        "percentage": 73.8
+      },
+      "is_top_floor": {
+        "count": 45,
+        "percentage": 73.8
+      },
+      "is_ground_floor": {
+        "count": 45,
+        "percentage": 73.8
+      },
+      "is_high_floor": {
+        "count": 45,
+        "percentage": 73.8
+      },
+      "floor_total_interaction": {
+        "count": 45,
+        "percentage": 73.8
+      },
+      "building_age": {
+        "count": 42,
+        "percentage": 68.9
+      },
+      "building_age_squared": {
+        "count": 42,
+        "percentage": 68.9
+      },
+      "building_age_log": {
+        "count": 42,
+        "percentage": 68.9
+      },
+      "is_new_building": {
+        "count": 42,
+        "percentage": 68.9
+      },
+      "is_post_2003": {
+        "count": 42,
+        "percentage": 68.9
+      },
+      "is_shin_gu_wu": {
+        "count": 42,
+        "percentage": 68.9
+      },
+      "age_category": {
+        "count": 42,
+        "percentage": 68.9
+      },
+      "rooms": {
+        "count": 58,
+        "percentage": 95.1
+      },
+      "halls": {
+        "count": 57,
+        "percentage": 93.4
+      },
+      "bathrooms": {
+        "count": 57,
+        "percentage": 93.4
+      },
+      "room_density": {
+        "count": 58,
+        "percentage": 95.1
+      },
+      "bathroom_ratio": {
+        "count": 57,
+        "percentage": 93.4
+      },
+      "asking_price_wan": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "price_per_ping": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "lat": {
+        "count": 0,
+        "percentage": 0.0
+      },
+      "lon": {
+        "count": 0,
+        "percentage": 0.0
+      },
+      "community": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "month": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "quarter": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "month_sin": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "month_cos": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "quarter_sin": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "quarter_cos": {
+        "count": 61,
+        "percentage": 100.0
+      }
+    }
+  },
+  "canonical_properties": {
+    "total_properties": 61,
+    "average_availability_score": 0.846,
+    "ml_ready_count": 55,
+    "ml_ready_percentage": 90.2,
+    "features": {
+      "building_area": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "building_area_ping": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "building_area_m2": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "district": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "building_type": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "building_type_encoded": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "is_apartment_building": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "is_apartment": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "is_townhouse": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "is_villa": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "is_studio": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "floor": {
+        "count": 45,
+        "percentage": 73.8
+      },
+      "total_floors": {
+        "count": 45,
+        "percentage": 73.8
+      },
+      "floor_ratio": {
+        "count": 45,
+        "percentage": 73.8
+      },
+      "is_top_floor": {
+        "count": 45,
+        "percentage": 73.8
+      },
+      "is_ground_floor": {
+        "count": 45,
+        "percentage": 73.8
+      },
+      "is_high_floor": {
+        "count": 45,
+        "percentage": 73.8
+      },
+      "floor_total_interaction": {
+        "count": 45,
+        "percentage": 73.8
+      },
+      "building_age": {
+        "count": 42,
+        "percentage": 68.9
+      },
+      "building_age_squared": {
+        "count": 42,
+        "percentage": 68.9
+      },
+      "building_age_log": {
+        "count": 42,
+        "percentage": 68.9
+      },
+      "is_new_building": {
+        "count": 42,
+        "percentage": 68.9
+      },
+      "is_post_2003": {
+        "count": 42,
+        "percentage": 68.9
+      },
+      "is_shin_gu_wu": {
+        "count": 42,
+        "percentage": 68.9
+      },
+      "age_category": {
+        "count": 42,
+        "percentage": 68.9
+      },
+      "rooms": {
+        "count": 58,
+        "percentage": 95.1
+      },
+      "halls": {
+        "count": 57,
+        "percentage": 93.4
+      },
+      "bathrooms": {
+        "count": 57,
+        "percentage": 93.4
+      },
+      "room_density": {
+        "count": 58,
+        "percentage": 95.1
+      },
+      "bathroom_ratio": {
+        "count": 57,
+        "percentage": 93.4
+      },
+      "asking_price_wan": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "price_per_ping": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "lat": {
+        "count": 0,
+        "percentage": 0.0
+      },
+      "lon": {
+        "count": 0,
+        "percentage": 0.0
+      },
+      "community": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "month": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "quarter": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "month_sin": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "month_cos": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "quarter_sin": {
+        "count": 61,
+        "percentage": 100.0
+      },
+      "quarter_cos": {
+        "count": 61,
+        "percentage": 100.0
+      }
+    }
+  }
+}

@@ -1,0 +1,178 @@
+[
+  {
+    "id": "138301",
+    "address": "桃園市桃園區日光路21號",
+    "community": "麗寶南法莊園-霞慕尼",
+    "district": "桃園區",
+    "price_wan": 1700.0,
+    "area_ping": 27.0,
+    "rooms": 2,
+    "building_type": "電梯大樓",
+    "building_age": null
+  },
+  {
+    "id": "19603862",
+    "address": "",
+    "community": "優質美居/全新/45.17坪/2139萬",
+    "district": "桃園區",
+    "price_wan": 2139.0,
+    "area_ping": 45.17,
+    "rooms": 3,
+    "building_type": "其他",
+    "building_age": 1
+  },
+  {
+    "id": "19631587",
+    "address": "",
+    "community": "近未來捷運富士三房車位",
+    "district": "桃園區",
+    "price_wan": 1780.0,
+    "area_ping": 41.98,
+    "rooms": 3,
+    "building_type": "其他",
+    "building_age": 20
+  },
+  {
+    "id": "19621320",
+    "address": "",
+    "community": "中路稀有邊間自有車庫透天",
+    "district": "桃園區",
+    "price_wan": 1988.0,
+    "area_ping": 29.65,
+    "rooms": 3,
+    "building_type": "其他",
+    "building_age": 51
+  },
+  {
+    "id": "19604620",
+    "address": "",
+    "community": "專任-上城高樓景觀大兩房車",
+    "district": "桃園區",
+    "price_wan": 1498.0,
+    "area_ping": 39.11,
+    "rooms": 2,
+    "building_type": "其他",
+    "building_age": 17
+  },
+  {
+    "id": "19603462",
+    "address": "",
+    "community": "桃園體育園區站💚41.81坪",
+    "district": "中壢區",
+    "price_wan": 1998.0,
+    "area_ping": 41.81,
+    "rooms": 2,
+    "building_type": "其他",
+    "building_age": null
+  },
+  {
+    "id": "19332903",
+    "address": "",
+    "community": "399萬就能買全聯正隔壁全新2房",
+    "district": "觀音區",
+    "price_wan": 399.0,
+    "area_ping": 16.3,
+    "rooms": 2,
+    "building_type": "其他",
+    "building_age": null
+  },
+  {
+    "id": "19617847",
+    "address": "",
+    "community": "親友專任🌟定泰翫寶龍臻美三房坡平車",
+    "district": "桃園區",
+    "price_wan": 2168.0,
+    "area_ping": 55.21,
+    "rooms": 3,
+    "building_type": "其他",
+    "building_age": 4
+  },
+  {
+    "id": "19241393",
+    "address": "",
+    "community": "💎君邑莫內💎楊梅核心即將成屋兩房車🔸屋主自售",
+    "district": "楊梅區",
+    "price_wan": 1188.0,
+    "area_ping": 33.32,
+    "rooms": 2,
+    "building_type": "其他",
+    "building_age": 1
+  },
+  {
+    "id": "19248257",
+    "address": "",
+    "community": "🍎🍎🍎藝文區-莊敬國小大4房(車位輪抽)27萬/坪",
+    "district": "桃園區",
+    "price_wan": 1118.0,
+    "area_ping": 41.28,
+    "rooms": 4,
+    "building_type": "其他",
+    "building_age": 31
+  },
+  {
+    "id": "19602305",
+    "address": "",
+    "community": "稀有優質🔥時尚🔥51.6萬/坪",
+    "district": "桃園區",
+    "price_wan": 2280.0,
+    "area_ping": 48.24,
+    "rooms": 3,
+    "building_type": "其他",
+    "building_age": 5
+  },
+  {
+    "id": "19527549",
+    "address": "",
+    "community": "中路3+1房雙車/可使用41坪/三面採光/前後大陽台/景觀戶",
+    "district": "桃園區",
+    "price_wan": 3988.0,
+    "area_ping": 86.6,
+    "rooms": 3,
+    "building_type": "其他",
+    "building_age": 6
+  },
+  {
+    "id": "19634621",
+    "address": "",
+    "community": "〔專〕承辦🌈小豪宅文青雙語富宇哈佛苑2房車",
+    "district": "龜山區",
+    "price_wan": 1468.0,
+    "area_ping": 30.48,
+    "rooms": 2,
+    "building_type": "其他",
+    "building_age": 1
+  },
+  {
+    "id": "19562344",
+    "address": "",
+    "community": "新鮮貨💎國家大院外棟兩房美屋",
+    "district": "中壢區",
+    "price_wan": 1888.0,
+    "area_ping": 36.5,
+    "rooms": 2,
+    "building_type": "其他",
+    "building_age": 2
+  },
+  {
+    "id": "19653729",
+    "address": "",
+    "community": "💓青埔辣台妹💓(專)竹城福岡-龍安商圈超殺兩房",
+    "district": "桃園區",
+    "price_wan": 998.0,
+    "area_ping": 27.35,
+    "rooms": 2,
+    "building_type": "其他",
+    "building_age": 22
+  },
+  {
+    "id": "19601025",
+    "address": "",
+    "community": "🌈富宇敦峰高樓永久景觀4房電動雙邊間雙車位",
+    "district": "龜山區",
+    "price_wan": 2658.0,
+    "area_ping": 59.57,
+    "rooms": 4,
+    "building_type": "其他",
+    "building_age": 5
+  }
+]

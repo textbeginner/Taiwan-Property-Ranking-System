@@ -1,0 +1,38 @@
+[
+  {
+    "id": "08cd6833280601b",
+    "address": null,
+    "community": "幸福社區D",
+    "district": "龜山區",
+    "price_wan": 538.0,
+    "area_ping": 24.8,
+    "floor": "4/5",
+    "rooms": 3,
+    "building_type": "公寓",
+    "url": "https://community.rakuya.com.tw/87734/sell/info?ehid=08cd6833280601b&from=list_prior_sort"
+  },
+  {
+    "id": "034efd332806534",
+    "address": "桃園市平鎮區漢口街",
+    "community": "阿淵推薦｜平鎮漢口八米活巷雙車透天",
+    "district": "平鎮區",
+    "price_wan": 1588.0,
+    "area_ping": 55.05,
+    "floor": "1/4",
+    "rooms": 4,
+    "building_type": "透天厝",
+    "url": "https://www.rakuya.com.tw/sell_item/info?ehid=034efd332806534&from=list_prior_sort"
+  },
+  {
+    "id": "0bdc3b33280608d",
+    "address": "桃園市桃園區德華街",
+    "community": "阿淵推薦｜龍安商圈近國道2號全新裝潢3房美宅",
+    "district": "桃園區",
+    "price_wan": 568.0,
+    "area_ping": 24.76,
+    "floor": "5/5",
+    "rooms": 3,
+    "building_type": "公寓",
+    "url": "https://www.rakuya.com.tw/sell_item/info?ehid=0bdc3b33280608d&from=list_prior_sort"
+  }
+]

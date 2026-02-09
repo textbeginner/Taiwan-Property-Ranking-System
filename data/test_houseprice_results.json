@@ -1,0 +1,38 @@
+[
+  {
+    "id": "31985913_1751057",
+    "address": null,
+    "community": "內壢嘉鼎京悅景觀四房雙車",
+    "district": "中壢區",
+    "price_wan": 4080.0,
+    "area_ping": 88.08,
+    "floor": "19/21",
+    "rooms": 4,
+    "building_type": "其他",
+    "url": "https://buy.houseprice.tw/house/31985913_1751057"
+  },
+  {
+    "id": "31284729_1730806",
+    "address": null,
+    "community": "小檜溪著東騰  景觀三房車",
+    "district": "桃園區",
+    "price_wan": 2280.0,
+    "area_ping": 43.97,
+    "floor": "7/14",
+    "rooms": 3,
+    "building_type": "其他",
+    "url": "https://buy.houseprice.tw/house/31284729_1730806"
+  },
+  {
+    "id": "32327034_2047452",
+    "address": null,
+    "community": "客運園區航空城【高誠君璽】邊間三房車",
+    "district": "大園區",
+    "price_wan": 1488.0,
+    "area_ping": 45.24,
+    "floor": "11/15",
+    "rooms": 3,
+    "building_type": "其他",
+    "url": "https://buy.houseprice.tw/house/32327034_2047452"
+  }
+]

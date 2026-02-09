@@ -1,0 +1,38 @@
+[
+  {
+    "id": "6082941",
+    "address": "台北市信義區中坡南路",
+    "community": "東方林園五室平車 社區型有管理 難得平面車位",
+    "district": "信義區",
+    "price_wan": 4680.0,
+    "area_ping": 62.26,
+    "floor": "1/7",
+    "rooms": 5,
+    "building_type": "其他",
+    "url": "https://buy.housefun.com.tw/buy/house/6082941"
+  },
+  {
+    "id": "6552701",
+    "address": "台北市大同區重慶北路一段",
+    "community": "L578近台北車站商三土地一層一戶美寓",
+    "district": "大同區",
+    "price_wan": 1480.0,
+    "area_ping": 12.62,
+    "floor": "3/4",
+    "rooms": null,
+    "building_type": "其他",
+    "url": "https://buy.housefun.com.tw/buy/house/6552701"
+  },
+  {
+    "id": "6533279",
+    "address": "台北市內湖區民權東路六段",
+    "community": "獨賣海華精美三室 邊間兩面採光、標準三室案件",
+    "district": "內湖區",
+    "price_wan": 4388.0,
+    "area_ping": 54.06,
+    "floor": "3/12",
+    "rooms": 3,
+    "building_type": "其他",
+    "url": "https://buy.housefun.com.tw/buy/house/6533279"
+  }
+]
