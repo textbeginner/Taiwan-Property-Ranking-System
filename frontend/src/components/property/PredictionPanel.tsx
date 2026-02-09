@@ -1,4 +1,3 @@
-import React from 'react'
 import {
   BarChart,
   Bar,
@@ -142,7 +141,7 @@ export function PredictionPanel({ data, className }: PredictionPanelProps) {
               <div className="p-3 rounded-lg border">
                 <h4 className="font-medium mb-2">Step 2: ML Ensemble 預測</h4>
                 <div className="space-y-2">
-                  {['XGBoost', 'LightGBM', 'CatBoost', 'Meta-Ridge'].map((model, i) => {
+                  {['XGBoost', 'LightGBM', 'CatBoost', 'Meta-Ridge'].map((model) => {
                     const variation = (Math.random() - 0.5) * 4
                     const value = fusedPrediction.pricePerPing + variation
                     const percentage = (value / 60) * 100

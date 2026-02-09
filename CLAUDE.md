@@ -1,487 +1,364 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+## Overview
+**Taiwan Property Ranking System** - ML-based real estate investment analysis identifying undervalued properties by comparing asking prices vs predicted market values.
 
-## Project Overview
-
-Taiwan Property Ranking System - A real estate investment analysis and property ranking system for Taiwan.
-
-**Goal**: Identify undervalued properties from multiple property listing platforms by comparing asking prices against ML-predicted market values.
-
-**Version**: v0.2.0 (Multi-Source Architecture)
-
-**Predecessor**: Inherits data and knowledge from `Predict House Price DEPRECATED`, but all code will be rewritten.
+| Attribute | Value |
+|-----------|-------|
+| Version | v0.2.0 (Multi-Source) |
+| Predecessor | `Predict House Price DEPRECATED` |
+| Region | Taoyuan City, Taiwan |
 
 ---
 
-## Multi-Source Platform Convention
+## Critical Constants (MUST USE)
 
-> **IMPORTANT**: When this documentation or the developer mentions "591 Houses" or
-> "591.com.tw", it refers to ALL property listing platforms that the system collects
-> data from. The project has expanded from single-source to multi-source architecture.
+```python
+PING_TO_SQM = 3.30579              # 1坪 = 3.30579 m²
+WAN = 10000                         # 1萬 = 10,000 TWD
+price_per_ping = (total_price / WAN) / (building_area / PING_TO_SQM)  # NO parking deduction
 
-### Active Listing Platforms
+# Urgency (days on market)
+URGENCY = {"FRESH": 7, "NORMAL": 30, "AGING": 60, "STALE": 90}
 
-| Platform | URL | Priority | Status |
-|----------|-----|----------|--------|
-| 591房屋 | 591.com.tw | PRIMARY | Active |
-| 樂屋網 | rakuya.com.tw | HIGH | Active |
-| 樂居 | leju.com.tw | HIGH | Cloudflare Blocked |
-| 5168比價王 | houseprice.tw | MEDIUM | Active |
-| 好房網 | housefun.com.tw | MEDIUM | Active |
+# Quality grades (kernel regression)
+QUALITY = {
+    "A": {"n_eff": 30, "span_days": 180},  # Highly reliable
+    "B": {"n_eff": 15, "span_days": 90},   # Reliable
+    "C": {"n_eff": 5, "span_days": 30},    # Reference only
+}
 
-### Excluded Platforms
+# ROC→Western: roc_year + 1911 (valid: 80-120 → 1991-2031)
+```
 
-Single-company platforms (信義房屋, 永慶房屋, etc.) are excluded due to limited data diversity.
+---
 
-### Platform Reliability Scores (for Price Reconciliation)
+## Platforms
 
-| Platform | Base Score | Notes |
-|----------|------------|-------|
-| 591 | 0.90 | Primary, most comprehensive data |
-| rakuya | 0.85 | Multi-agent aggregator |
-| leju | 0.80 | Analytics platform |
-| houseprice | 0.75 | Price comparison focus |
-| housefun | 0.70 | Media platform |
+| Platform | URL | Priority | Score | Status |
+|----------|-----|----------|-------|--------|
+| 591房屋 | 591.com.tw | PRIMARY | 0.90 | Active |
+| 樂屋網 | rakuya.com.tw | HIGH | 0.85 | Active |
+| 樂居 | leju.com.tw | HIGH | 0.80 | Blocked |
+| 5168比價王 | houseprice.tw | MEDIUM | 0.75 | Active |
+| 好房網 | housefun.com.tw | MEDIUM | 0.70 | Active |
+
+> "591 Houses" references ALL platforms (multi-source architecture).
+> Single-company platforms (信義/永慶房屋) excluded.
 
 ---
 
 ## Data Sources
 
-| Source | Location | Description |
-|--------|----------|-------------|
-| Government Real Price Data | `data/raw/government_real_estate/` | 41 quarters (2016-2026), Taoyuan City |
-| Multi-Platform Listings DB | `data/listings_multi.db` | SQLite - all platform source listings |
-| Canonical Properties DB | `data/canonical_properties.db` | Deduplicated/merged properties |
-| 591 Listings DB (Legacy) | `data/listings_591.db` | SQLite - 591 only (deprecated) |
-| Sinyi Index | `data/external/sinyi_index.csv` | Housing price index |
-| Geocode Cache | `data/geocode_cache.db` | Address geocoding cache |
+| Source | Location |
+|--------|----------|
+| Government Real Price | `data/raw/government_real_estate/` (41 quarters, 2016-2026) |
+| Multi-Platform Listings | `data/listings_multi.db` |
+| Canonical Properties | `data/canonical_properties.db` (deduplicated) |
+| Sinyi Index | `data/external/sinyi_index.csv` |
+| Geocode Cache | `data/geocode_cache.db` |
+| Legacy 591 | `data/listings_591.db` (deprecated) |
 
-## Critical Constants
+---
 
-```python
-PING_TO_SQM = 3.30579      # 1坪 = 3.30579 m²
-WAN = 10000                 # 1萬 = 10,000 TWD
-
-# Price calculation (Taiwan standard - DO NOT deduct parking)
-price_per_ping = (total_price / WAN) / (building_area / PING_TO_SQM)
-
-# Urgency thresholds (days on market)
-FRESH = 7       # New listing
-NORMAL = 30     # Normal sales period
-AGING = 60      # Getting anxious
-STALE = 90+     # Desperate seller
-
-# Quality grades (for kernel regression estimates)
-QUALITY_A = {"n_eff": 30, "span_days": 180}  # Highly reliable
-QUALITY_B = {"n_eff": 15, "span_days": 90}   # Reliable
-QUALITY_C = {"n_eff": 5, "span_days": 30}    # Reference only
-```
-
-## Core Architecture
+## Architecture
 
 ```
-┌─────────────────────────────────────────────────────────────┐
-│  Multi-Source Data Collection Layer                         │
-│  ┌───────────────────────────────────────────────────────┐  │
-│  │ IPropertyScraper Interface                             │  │
-│  │ ├── Scraper591    (Primary)                           │  │
-│  │ ├── ScraperRakuya (High Priority)                     │  │
-│  │ ├── ScraperLeju   (High Priority)                     │  │
-│  │ └── ScraperHousePrice / ScraperHouseFun (Medium)      │  │
-│  └───────────────────────────────────────────────────────┘  │
-└─────────────────────────────────────────────────────────────┘
-                           ↓
-┌─────────────────────────────────────────────────────────────┐
-│  Cross-Platform Deduplication Engine                        │
-│  ├── PropertyFingerprint (Tier 1/2/3 matching)             │
-│  ├── CommunityNameMatcher (fuzzy community matching)        │
-│  ├── AddressResolver (address inference)                    │
-│  ├── CrossPlatformPriceReconciler (Bayesian fusion)        │
-│  └── InferenceAuditTrail (transparency logging)            │
-└─────────────────────────────────────────────────────────────┘
-                           ↓
-┌─────────────────────────────────────────────────────────────┐
-│  LvrFilter: Remove non-market transactions                  │
-└─────────────────────────────────────────────────────────────┘
-                           ↓
-┌─────────────────────────────────────────────────────────────┐
-│  ML Layer:                                                  │
-│  - Stacking Ensemble (XGBoost + LightGBM + CatBoost)       │
-│  - Multi-Scope Estimator (Nadaraya-Watson Kernel)          │
-│  - Bayesian Prior → Posterior → Residual Calibration       │
-└─────────────────────────────────────────────────────────────┘
-                           ↓
-┌─────────────────────────────────────────────────────────────┐
-│  Investment Analysis: Bargaining + Tax + ROI               │
-└─────────────────────────────────────────────────────────────┘
-                           ↓
-┌─────────────────────────────────────────────────────────────┐
-│  Ranking: 9-scope weighted composite score                 │
-└─────────────────────────────────────────────────────────────┘
+Multi-Source Scrapers (IPropertyScraper) → Deduplication Engine → LvrFilter → ML Layer → Investment Analysis → Ranking
 ```
 
-## Data Processing Rules
+**Deduplication Engine**: PropertyFingerprint (3-tier), CommunityNameMatcher, AddressResolver, CrossPlatformPriceReconciler (Bayesian), InferenceAuditTrail
 
-### LvrFilter (MUST apply first)
-Filter special transactions that don't reflect true market prices:
-- 親友/親屬/配偶/二親等 (family transactions)
-- 員工/職工 (employee transactions)
-- 法拍/急售 (foreclosure/distress sales)
-- 政府/公有 (government transactions)
+**ML Layer**: Stacking Ensemble (XGB+LGBM+CatBoost) + Multi-Scope Kernel Estimator + Bayesian Calibration
 
-Expected removal rate: 0.5% - 3%
+---
 
-### ROC Date Conversion
-```python
-# 民國 → 西元: 1141203 = ROC 114/12/03 → 2025-12-03
-# Valid ROC year range: 80-120 (1991-2031)
-western_year = roc_year + 1911
-```
-
-### Chinese Floor Parsing
-- "四層" → 4
-- "十一層" → 11
-- "地下二層" → -2
-
-## ML Model Specifications
+## ML Specifications
 
 ### Stacking Ensemble
-- Base models: XGBoost, LightGBM, CatBoost
-- Meta-learner: Ridge Regression (alpha=1.0)
-- Training: 5-fold OOF predictions to avoid leakage
+- Base: XGBoost, LightGBM, CatBoost
+- Meta: Ridge Regression (α=1.0), 5-fold OOF
 
 ### Multi-Scope Estimator (6 scopes)
-1. ML_ENSEMBLE (weight: 0.25) - Global ML model
-2. COMMUNITY (weight: 0.20) - Same community
-3. RADIUS_100M (weight: 0.15) - 100m radius
-4. RADIUS_300M (weight: 0.15) - 300m radius
-5. RADIUS_500M (weight: 0.10) - 500m radius
-6. ROAD_SECTION (weight: 0.15) - Same road
+| Scope | Weight |
+|-------|--------|
+| ML_ENSEMBLE | 0.25 |
+| COMMUNITY | 0.20 |
+| RADIUS_100M | 0.15 |
+| RADIUS_300M | 0.15 |
+| RADIUS_500M | 0.10 |
+| ROAD_SECTION | 0.15 |
 
-### Kernel Regression Parameters
-- Area bandwidth: 10 坪
-- Age bandwidth: 10 years
-- Floor bandwidth: 3 floors
-- Recency half-life: 365 days
-- Bootstrap threshold: n_eff >= 15
+### Kernel Bandwidths
+Area: 10坪 | Age: 10yr | Floor: 3 | Recency: 365d half-life | Bootstrap: n_eff≥15
 
-## Investment Analysis
+---
 
-### Taiwan Property Tax (房地合一稅 2.0)
-| Holding Period | Tax Rate |
-|---------------|----------|
-| < 1 year | 45% |
-| < 2 years | 35% |
-| < 5 years | 20% |
-| < 10 years | 15% |
-| > 10 years | 0% |
+## Data Processing
 
-### Rental Yield Standards
-- >= 5%: Excellent
-- >= 3%: Good
-- >= 2%: Acceptable (needs appreciation)
-- < 2%: Not recommended
+### LvrFilter (APPLY FIRST)
+Remove: 親友/親屬/配偶/二親等, 員工/職工, 法拍/急售, 政府/公有 (expect 0.5-3% removal)
 
-## Multi-Source Scraper Config
+### Fingerprint Matching
+| Tier | Confidence | Action | Hash Components |
+|------|------------|--------|-----------------|
+| 1 | 95%+ | Auto-merge | addr\|area±0.5\|floor\|total_floors\|rooms |
+| 2 | 85-94% | Verify | addr\|area±2.0\|floor±1 |
+| 3 | 70-84% | Review | district\|area±5.0\|type |
 
-### IPropertyScraper Interface
-
-All platform scrapers must implement:
+### Price Reconciliation
 ```python
-class IPropertyScraper(Protocol):
-    def search_listings(self, region, filters) -> List[RawListing]
-    def get_detail(self, listing_id) -> RawListingDetail
-    def get_platform_name(self) -> str
+VARIANCE = {"consistent": 0.03, "minor": 0.08, "significant": 0.15, "conflict": inf}
+reconciled = Σ(price_i × precision_i) / Σ(precision_i)  # Bayesian fusion
 ```
 
-### 591 Scraper Config (Reference Implementation)
+---
+
+## Investment
+
+### Taiwan Property Tax 2.0
+| Hold | Rate |
+|------|------|
+| <1y | 45% |
+| <2y | 35% |
+| <5y | 20% |
+| <10y | 15% |
+| 10y+ | 0% |
+
+### Rental Yield
+≥5%: Excellent | ≥3%: Good | ≥2%: Acceptable | <2%: Not recommended
+
+---
+
+## Ranking
 
 ```python
-BASE_URL = "https://sale.591.com.tw"
-BFF_SEARCH_URL = "https://bff-house.591.com.tw/v1/web/sale/list"
-BFF_DETAIL_URL = "https://bff.591.com.tw/v1/house/sale/detail"
-
-# Rate limiting
-base_delay_search = 3.0  # seconds
-base_delay_detail = 5.0  # seconds
-jitter_factor = 0.2      # ±20% randomization
-```
-
-### Property Fingerprint (Cross-Platform Deduplication)
-
-Three-tier fingerprint matching system:
-
-```python
-# Tier 1: Strong match (95%+ confidence) - auto merge
-strong_hash = SHA256(normalized_address|area_±0.5|floor|total_floors|rooms)[:16]
-
-# Tier 2: Medium match (85-94%) - verify with community
-medium_hash = SHA256(normalized_address|area_±2.0|floor_±1)[:16]
-
-# Tier 3: Weak match (70-84%) - flag for review
-weak_hash = SHA256(district|area_±5.0|building_type)[:16]
-```
-
-### Cross-Platform Price Reconciliation
-
-Extends BayesianScopeFusion methodology for multi-source price conflicts:
-
-```python
-# Variance thresholds
-VARIANCE_THRESHOLDS = {
-    "consistent": 0.03,     # <3% - prices agree
-    "minor_variance": 0.08, # 3-8% - minor discrepancy
-    "significant": 0.15,    # 8-15% - needs investigation
-    "conflict": float('inf'), # >15% - problematic
-}
-
-# Reconciliation uses precision-weighted Bayesian fusion
-# Higher platform reliability = higher precision = more weight
-reconciled_price = Σ(price_i × precision_i) / Σ(precision_i)
-```
-
-## Ranking Formula
-
-```python
-# Price difference percentage
-diff_pct = (asking_price - predicted_price) / predicted_price * 100
-# Negative = potential good deal
-
-# Composite score (weighted average across available scopes)
+diff_pct = (asking - predicted) / predicted * 100  # Negative = good deal
 composite = Σ(weight_i × pct_i) / Σ(weight_i)
-
-# Consistency check
-inconsistent = std(all_scope_percentages) > 15%
+inconsistent = std(all_scope_pcts) > 15%
 ```
+
+---
+
+## Scraper Config
+
+```python
+# 591 Reference
+BASE_URL = "https://sale.591.com.tw"
+BFF_SEARCH = "https://bff-house.591.com.tw/v1/web/sale/list"
+BFF_DETAIL = "https://bff.591.com.tw/v1/house/sale/detail"
+DELAY = {"search": 3.0, "detail": 5.0, "jitter": 0.2}
+```
+
+---
 
 ## Directory Structure
 
 ```
-Taiwan Property Ranking System/
-├── data/
-│   ├── raw/government_real_estate/  # 41 quarters
-│   ├── external/sinyi_index.csv
-│   ├── processed/                   # Generated
-│   ├── listings_multi.db            # Multi-platform source listings
-│   ├── canonical_properties.db      # Deduplicated properties
-│   ├── listings_591.db              # Legacy (deprecated)
-│   └── geocode_cache.db
-├── docs/
-│   ├── UI_UX_DESIGN_PLAN.md         # UI/UX specifications
-│   └── design-tokens/               # Extracted design tokens
-│       ├── typography.md
-│       ├── colors.md
-│       ├── spacing.md
-│       └── animation.md
-├── .claude/skills/                  # Reference encyclopedia
-│   └── property-ranking-knowledge/
-│       └── agents/                  # Domain-specific references
-├── src/
-│   ├── scrapers/                    # Multi-platform scrapers
-│   │   ├── base.py                  # IPropertyScraper interface
-│   │   ├── scraper_591.py
-│   │   ├── scraper_rakuya.py
-│   │   └── ...
-│   ├── dedup/                       # Cross-platform deduplication
-│   │   ├── fingerprint.py
-│   │   ├── price_reconciler.py
-│   │   └── audit_trail.py
-│   └── ...                          # To be developed
-├── tests/                           # To be developed
-├── models/                          # Trained models
-├── PROJECT_KNOWLEDGE_BASE.md        # Authoritative algorithms & specs
-├── CODE_TEMPLATES.md                # Implementation templates
-├── FROZEN_FEATURES.md               # Deferred features
-└── CLAUDE.md                        # This file
+├── data/{raw/,processed/,external/,*.db}
+├── docs/{UI_UX_DESIGN_PLAN.md,design-tokens/}
+├── src/{scrapers/,dedup/,...}
+├── .claude/skills/property-ranking-knowledge/agents/
+├── PROJECT_KNOWLEDGE_BASE.md  # Authoritative algorithms
+├── CODE_TEMPLATES.md          # Implementation templates
+├── FROZEN_FEATURES.md         # Deferred features
+└── CLAUDE.md
 ```
+
+---
 
 ## Knowledge Base
 
-For detailed algorithms, code templates, and implementation specifics, see:
-- **PROJECT_KNOWLEDGE_BASE.md** - Authoritative source for all algorithms and specifications
-- **CODE_TEMPLATES.md** - Complete code templates for implementation
-- **FROZEN_FEATURES.md** - Deferred features (taxes, ROI, flip profits)
+| Document | Purpose |
+|----------|---------|
+| PROJECT_KNOWLEDGE_BASE.md | Authoritative algorithms & specs |
+| CODE_TEMPLATES.md | Implementation templates |
+| FROZEN_FEATURES.md | Deferred features |
 
-## Reference Encyclopedia (agents/)
-
-**DESCRIPTIVE** - External knowledge collections, NOT part of project plan.
-
-Use for guidance, not prescription. Developers pick what helps.
-
-| Domain | Path | Use For |
-|--------|------|---------|
-| ML/Statistics | `agents/ml-statistics/` | Algorithm references |
-| Software Engineering | `agents/software-engineering/` | Code practice references |
-| Data Engineering | `agents/data-engineering/` | Pipeline references |
-| Taiwan Domain | `agents/taiwan-domain/` | Taiwan-specific knowledge |
-| Advanced ML | `agents/advanced-ml/` | Advanced technique references |
-| Cross-disciplinary | `agents/cross-disciplinary/` | Cross-disciplinary references |
-
-### Skill Navigation
-
-- **Reference index**: `.claude/skills/property-ranking-knowledge/SKILL.md`
-- **Commands**: `/lookup-knowledge`, `/list-agents`, `/deep-dive`
+**Reference Encyclopedia**: `.claude/skills/property-ranking-knowledge/agents/` (ML, SWE, Data, Taiwan domain)
+**Commands**: `/lookup-knowledge`, `/list-agents`, `/deep-dive`
 
 ---
 
-## Dependencies Check System
+## Dependencies
 
-**CRITICAL**: This project uses a dependency tracking system in `.deps/`.
-
-### Before ANY Development Session
-
-1. The system automatically runs `/deps-check` at session start (via hooks)
-2. Review any warnings or pending updates
-3. Address dependency issues before proceeding
-
-### When Modifying Files
-
-After editing tracked files, be aware of dependencies:
-
-| File Changed | May Require Updates To |
-|--------------|------------------------|
-| PROJECT_KNOWLEDGE_BASE.md | CLAUDE.md (constants), CODE_TEMPLATES.md (algorithms) |
-| CLAUDE.md | Verify consistency with PROJECT_KNOWLEDGE_BASE.md |
-| CODE_TEMPLATES.md | Verify matches PROJECT_KNOWLEDGE_BASE.md algorithms |
-| src/*.py (future) | Update specs if behavior changes |
-
-### Parameters That Must Stay Synchronized
-
-These values must match across all locations:
-
-| Parameter | Value | Locations |
-|-----------|-------|-----------|
-| PING_TO_SQM | 3.30579 | PKB Section 6, CLAUDE.md |
-| WAN | 10000 | PKB Section 6, CLAUDE.md |
-| QUALITY_A | n_eff=30, span=180 | PKB Section 3.3.5, CLAUDE.md |
-| QUALITY_B | n_eff=15, span=90 | PKB Section 3.3.5, CLAUDE.md |
-| QUALITY_C | n_eff=5, span=30 | PKB Section 3.3.5, CLAUDE.md |
-| URGENCY | 7/30/60/90 days | PKB Section 6, CLAUDE.md |
-
-### When Creating New Files
-
-After creating any new file:
-
-1. Check if it matches auto_tracking patterns in `.deps/DEPENDENCIES.yaml`
-2. If trackable, suggest adding with `/deps-update`
-3. Identify dependencies (which specs does it implement?)
-4. Update the graph with `/deps-visualize`
-
-### Before Ending Session
-
-1. The system automatically runs `/deps-check` at session end
-2. Ensure no unresolved dependency issues
-3. Update `.deps/DEPENDENCIES.yaml` if new dependencies were created
-
-### Quick Commands
+**System**: `.deps/` tracks file dependencies.
 
 | Command | Purpose |
 |---------|---------|
-| `/deps-check` | Full dependency validation |
-| `/deps-status` | Quick status summary |
-| `/deps-update` | Add new files/relationships |
-| `/deps-visualize` | Regenerate dependency graph |
-| `/deps-scan` | Find untracked files |
+| `/deps-check` | Full validation |
+| `/deps-status` | Quick status |
+| `/deps-update` | Add files |
+| `/deps-visualize` | Regenerate graph |
 
-### Key Files
-
-| File | Purpose |
-|------|---------|
-| `.deps/DEPENDENCIES.yaml` | Central manifest (source of truth) |
-| `.deps/DEPENDENCY_GRAPH.md` | Visual representation (Mermaid) |
-| `.deps/PENDING_UPDATES.md` | Changes needing attention |
-| `.deps/README.md` | Full system documentation |
+**Synced Parameters**: PING_TO_SQM, WAN, QUALITY grades, URGENCY tiers across PKB & CLAUDE.md
 
 ---
 
-## Quality Assurance Framework
+## QA Framework
 
-### Code Review Requirements
+### Code Review
+Standard: 1 peer | Normal: 1+TL | Significant: 2+TL+ADR | ML: ML peer+TL
 
-| Change Type | Reviewers Required | Approval Authority |
-|-------------|-------------------|--------------------|
-| Standard (bug fix, docs) | 1 peer | Peer approval |
-| Normal (new feature) | 1 peer + Tech Lead | Tech Lead |
-| Significant (architecture) | 2 peers + Tech Lead | ADR + Tech Lead |
-| ML Model Changes | ML peer + Tech Lead | ML Lead |
+### Checklist
+- [ ] PING_TO_SQM=3.30579, WAN=10000 consistent
+- [ ] Quality grades: A≥30, B≥15, C≥5, D<5
+- [ ] diff_pct: (asking-predicted)/predicted×100
+- [ ] No parking deduction, no datetime.now() in ML
 
-### Code Review Checklist (Taiwan Property Specific)
+### Coverage
+Python: ≥80% (ML:85%, Dedup:90%) | TS: ≥70% (Stores:80%) | E2E: 100% critical
 
-**Business Logic:**
-- [ ] PING_TO_SQM = 3.30579 used consistently
-- [ ] WAN = 10000 for all price calculations
-- [ ] Quality grades match spec (A: n_eff≥30, B: ≥15, C: ≥5, D: <5)
-- [ ] Urgency tiers: FRESH(7d), NORMAL(30d), AGING(60d), STALE(90d+)
-- [ ] diff_pct formula: (asking - predicted) / predicted × 100
-- [ ] No parking price deduction (Taiwan standard)
+### Performance
+| Endpoint | p95 | Alert |
+|----------|-----|-------|
+| /properties/{id}/predictions | <200ms | >500ms |
+| /properties/search | <500ms | >1s |
+| Batch 5000 | <5min | >10min |
 
-**ML-Specific:**
-- [ ] LvrFilter applied before ML processing
-- [ ] No time leakage in ML code (use prediction_date parameter)
-- [ ] No datetime.now() in src/ml/ files
-- [ ] Training/test split respects temporal order
+---
 
-### Testing Requirements
+## Enforcement Agent System
 
-| Component | Coverage Target | Framework | Enforcement |
-|-----------|----------------|-----------|-------------|
-| Python Overall | ≥80% | pytest-cov | CI blocks merge |
-| Python ML Core | ≥85% | pytest-cov | CI blocks merge |
-| Python Deduplication | ≥90% | pytest-cov | CI blocks merge |
-| TypeScript Overall | ≥70% | vitest | CI blocks merge |
-| TypeScript Stores | ≥80% | vitest | CI blocks merge |
-| E2E Critical Paths | 100% | Playwright | Manual review |
+**CRITICAL**: The enforcement agent system uses a **two-tier collaborative architecture**. All agents work together, not in conflict.
 
-### Performance Targets
+### Agent Architecture Overview
 
-| Endpoint | p95 Latency | Alert Threshold |
-|----------|-------------|-----------------|
-| GET /properties/{id}/predictions | <200ms | >500ms |
-| GET /properties/search | <500ms | >1000ms |
-| Batch 5000 predictions | <5min | >10min |
-
-### Pre-Commit Hooks (Mandatory)
-
-All commits must pass pre-commit hooks. Run `pre-commit install` on setup.
-
-```bash
-# Hook categories:
-# - Ruff (lint + format)
-# - Mypy (type checking)
-# - Bandit (security)
-# - ESLint + TypeScript
-# - Critical constant verification
-# - No datetime.now() in ML code
+```
+┌─────────────────────────────────────────────────────────────────────────┐
+│                    CORE AGENTS (Always Run - ALL Code)                  │
+│  These 5 agents run for EVERY code change, regardless of scope          │
+├─────────────────────────────────────────────────────────────────────────┤
+│  1. development-workflow-orchestrator  → Session Start                  │
+│  2. coding-standards-enforcer          → Before Code Write              │
+│  3. security-enforcement-agent         → Before Code Write + Commit     │
+│  4. testing-requirements-enforcer      → After Code Write               │
+│  5. qa-gate-enforcer                   → Before Commit                  │
+└─────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────┐
+│                 CONDITIONAL AGENTS (Run Based on Scope)                 │
+│  These 4 agents run ADDITIONALLY when you modify their scope            │
+├─────────────────────────────────────────────────────────────────────────┤
+│  6. ml-pipeline-enforcement-agent      → src/ml/** changes              │
+│  7. data-quality-enforcement-agent     → src/data_collection/** changes │
+│  8. api-contract-enforcement-agent     → src/api/** changes             │
+│  9. performance-enforcement-agent      → Performance-sensitive code     │
+└─────────────────────────────────────────────────────────────────────────┘
 ```
 
-### Standards Documents
+### Tier 1: Core Agents (Mandatory for ALL Code)
 
-| Document | Purpose |
-|----------|---------|
-| `docs/CODING_STANDARDS.md` | Hard & soft coding standards |
-| `docs/QA_FRAMEWORK.md` | DoD, DoR, ATP templates |
-| `docs/TESTING_STRATEGY.md` | Test pyramid, ML tests |
-| `.pre-commit-config.yaml` | Pre-commit hook config |
-| `.github/workflows/ci.yml` | CI/CD pipeline |
+| Agent | Priority | Trigger | Purpose |
+|-------|----------|---------|---------|
+| `development-workflow-orchestrator` | HIGHEST | session_start | Master coordinator for all development |
+| `coding-standards-enforcer` | CRITICAL | before_code_write | Type hints, docstrings, complexity |
+| `security-enforcement-agent` | CRITICAL | before_code_write, before_commit | OWASP Top 10, secrets, auth |
+| `testing-requirements-enforcer` | CRITICAL | after_code_write | Coverage, test pyramid, flaky tests |
+| `qa-gate-enforcer` | CRITICAL | before_commit | Definition of Done, final validation |
 
-### Definition of Done (Quick Reference)
+### Tier 2: Conditional Agents (Scope-Based)
 
-**All Components:**
-- [ ] Code reviewed and approved
-- [ ] All tests passing (unit, integration)
-- [ ] Coverage thresholds met
-- [ ] No linting errors
-- [ ] Documentation updated
+| Agent | Priority | Scope | When to Run |
+|-------|----------|-------|-------------|
+| `ml-pipeline-enforcement-agent` | HIGH | `src/ml/**` | Modifying ML models, features, training |
+| `data-quality-enforcement-agent` | HIGH | `src/data_collection/**`, `src/preprocessing/**` | Modifying scrapers, data processing |
+| `api-contract-enforcement-agent` | HIGH | `src/api/**` | Modifying API endpoints, schemas |
+| `performance-enforcement-agent` | HIGH | All `src/**` | Adding latency-sensitive code |
 
-**ML Models (Additional):**
-- [ ] MAPE < 15% on holdout
-- [ ] No time leakage verified
-- [ ] Model artifacts versioned
-- [ ] 5-fold CV completed
+### How They Work Together (Example Flow)
 
-**API Endpoints (Additional):**
-- [ ] OpenAPI docs generated
-- [ ] p95 latency verified
-- [ ] Rate limiting tested
-- [ ] Error responses validated
+```
+Developer modifies: src/ml/ensemble.py
+
+Execution Order:
+1. [CORE] coding-standards-enforcer     → Check types, docs, complexity
+2. [CORE] security-enforcement-agent    → Check for security issues
+3. [COND] ml-pipeline-enforcement-agent → Check for datetime.now(), time leakage
+4. [CORE] testing-requirements-enforcer → Verify 85% ML coverage
+5. [CORE] qa-gate-enforcer              → Final DoD checklist
+```
+
+### Enforcement Rules
+- **COLLABORATIVE**: Agents complement each other, they don't conflict
+- **ADDITIVE**: Conditional agents ADD checks on top of core agents
+- **BLOCKING**: All applicable agents must pass before code is accepted
+- **NO EXCEPTIONS**: Even "quick fixes" must comply
+- **AUDIT TRAIL**: All violations must be documented
+
+### Agent Locations
+```
+.claude/agents/
+├── development-workflow-orchestrator.md  # [CORE] Master orchestrator
+├── coding-standards-enforcer.md          # [CORE] Coding standards
+├── security-enforcement-agent.md         # [CORE] Security (OWASP)
+├── testing-requirements-enforcer.md      # [CORE] Testing requirements
+├── qa-gate-enforcer.md                   # [CORE] QA gates
+├── ml-pipeline-enforcement-agent.md      # [COND] ML pipeline
+├── data-quality-enforcement-agent.md     # [COND] Data quality
+├── api-contract-enforcement-agent.md     # [COND] API contracts
+└── performance-enforcement-agent.md      # [COND] Performance
+```
+
+### Quick Enforcement Commands
+```bash
+# Full enforcement (all 8 phases)
+/full-enforcement
+
+# Scope-specific enforcement
+/enforce-standards    # Coding standards only
+/enforce-security     # Security scan only
+/enforce-ml           # ML pipeline only
+/enforce-api          # API contract only
+/enforce-tests        # Testing requirements only
+/enforce-qa           # QA gates only
+
+# Manual validation commands
+pre-commit run --all-files && pytest --cov --cov-fail-under=80
+mypy --strict src/ && cd frontend && npx tsc --noEmit
+bandit -r src/ -ll && detect-secrets scan
+```
+
+### 8-Phase Enforcement Pipeline
+
+| Phase | Agent | Focus |
+|-------|-------|-------|
+| 1 | security-enforcement-agent | OWASP, secrets, auth |
+| 2 | coding-standards-enforcer | Types, docs, complexity |
+| 3 | data-quality-enforcement-agent | LvrFilter, dedup (if applicable) |
+| 4 | ml-pipeline-enforcement-agent | Time leakage, models (if applicable) |
+| 5 | api-contract-enforcement-agent | OpenAPI, schemas (if applicable) |
+| 6 | performance-enforcement-agent | Latency, N+1 (if applicable) |
+| 7 | testing-requirements-enforcer | Coverage, test pyramid |
+| 8 | qa-gate-enforcer | DoD, pre-commit, sign-off |
+
+---
+
+## Session Requirements
+
+### Standards
+- All code must conform to QA Framework
+- All changes require tests meeting coverage targets
+- Pre-commit hooks mandatory
+- **Mandatory enforcement agents must be followed**
+
+### Session Start Protocol (MANDATORY)
+1. Load `development-workflow-orchestrator` agent
+2. Review `CLAUDE.md` for context and constants
+3. Check `TO_DO_LIST.md` for pending items
+4. Verify enforcement agents are active
+
+### During Development (MANDATORY)
+1. Invoke `coding-standards-enforcer` before writing code
+2. Apply all coding standards continuously
+3. Write tests alongside code (not after)
+4. Invoke `testing-requirements-enforcer` after code changes
+
+### Session End Protocol (MANDATORY)
+1. Invoke `qa-gate-enforcer` for final validation
+2. Run full pre-commit validation
+3. Update `TO_DO_LIST.md` (completed/new/in-progress/blockers)
+4. Identify & update dependent files (see Dependencies)
+5. Optimize large files if needed
+6. Document any deferred items with justification

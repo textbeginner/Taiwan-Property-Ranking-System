@@ -1,4 +1,3 @@
-import React from 'react'
 import { Heart, MapPin, BarChart3, Phone, Home, Building2 } from 'lucide-react'
 import { Card, CardContent, CardHeader, CardFooter } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
@@ -16,7 +15,6 @@ import {
   formatUnitPrice,
   formatPercentage,
   getUrgencyTier,
-  urgencyTierLabels,
   urgencyTierIcons,
   getScoreTier,
   getPriceDiffStatus,

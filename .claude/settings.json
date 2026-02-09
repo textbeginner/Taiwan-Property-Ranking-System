@@ -17,5 +17,150 @@
   "permissions": {},
   "preferences": {
     "autoCompact": true
+  },
+  "agents": {
+    "mandatory": {
+      "development-workflow-orchestrator": {
+        "priority": "highest",
+        "trigger": "session_start",
+        "path": ".claude/agents/development-workflow-orchestrator.md",
+        "description": "Master orchestrator for all development activities",
+        "version": "2.0.0"
+      },
+      "coding-standards-enforcer": {
+        "priority": "critical",
+        "trigger": "before_code_write",
+        "path": ".claude/agents/coding-standards-enforcer.md",
+        "description": "Enforces all coding standards before code changes",
+        "version": "2.0.0"
+      },
+      "security-enforcement-agent": {
+        "priority": "critical",
+        "trigger": ["before_code_write", "before_commit"],
+        "path": ".claude/agents/security-enforcement-agent.md",
+        "description": "Enforces OWASP Top 10 compliance and security standards",
+        "version": "1.0.0"
+      },
+      "testing-requirements-enforcer": {
+        "priority": "critical",
+        "trigger": "after_code_write",
+        "path": ".claude/agents/testing-requirements-enforcer.md",
+        "description": "Enforces testing requirements after code changes",
+        "version": "2.0.0"
+      },
+      "qa-gate-enforcer": {
+        "priority": "critical",
+        "trigger": "before_commit",
+        "path": ".claude/agents/qa-gate-enforcer.md",
+        "description": "Enforces QA gates before any commit",
+        "version": "2.0.0"
+      }
+    },
+    "conditional": {
+      "ml-pipeline-enforcement-agent": {
+        "priority": "high",
+        "trigger": ["ml_change", "during_code_write"],
+        "path": ".claude/agents/ml-pipeline-enforcement-agent.md",
+        "description": "Enforces ML pipeline standards and time leakage prevention",
+        "version": "1.0.0",
+        "scope": ["src/ml/**", "tests/ml/**"],
+        "mandatory_for_scope": true
+      },
+      "data-quality-enforcement-agent": {
+        "priority": "high",
+        "trigger": ["data_change", "data_ingestion"],
+        "path": ".claude/agents/data-quality-enforcement-agent.md",
+        "description": "Enforces data quality standards and LvrFilter validation",
+        "version": "1.0.0",
+        "scope": ["src/data_collection/**", "src/preprocessing/**", "tests/data/**"]
+      },
+      "api-contract-enforcement-agent": {
+        "priority": "high",
+        "trigger": ["api_change", "after_code_write"],
+        "path": ".claude/agents/api-contract-enforcement-agent.md",
+        "description": "Enforces API contract standards and OpenAPI compliance",
+        "version": "1.0.0",
+        "scope": ["src/api/**", "tests/api/**"]
+      },
+      "performance-enforcement-agent": {
+        "priority": "high",
+        "trigger": ["performance_change", "after_code_write"],
+        "path": ".claude/agents/performance-enforcement-agent.md",
+        "description": "Enforces performance standards and optimization patterns",
+        "version": "1.0.0",
+        "scope": ["src/**"]
+      }
+    },
+    "enforcement": {
+      "enabled": true,
+      "blockOnViolation": true,
+      "requireAllAgents": true,
+      "violationSeverity": {
+        "critical": ["hardcoded_secrets", "sql_injection", "datetime_now_in_ml", "lvrfilter_not_applied", "type_errors"],
+        "high": ["coverage_below_threshold", "missing_auth", "breaking_api_change", "golden_dataset_regression"],
+        "medium": ["missing_docstrings_public_api", "complexity_above_threshold", "n_plus_one_query"],
+        "low": ["style_violations", "missing_examples"]
+      }
+    }
+  },
+  "developmentWorkflow": {
+    "enforceStandards": true,
+    "requireTests": true,
+    "requireDocumentation": true,
+    "coverageThresholds": {
+      "python": {
+        "overall": 80,
+        "ml": 85,
+        "dedup": 90,
+        "api": 85
+      },
+      "typescript": {
+        "overall": 70,
+        "stores": 80,
+        "utilities": 85
+      }
+    },
+    "preCommitRequired": true,
+    "blockingViolations": [
+      "type_errors",
+      "coverage_below_threshold",
+      "security_vulnerabilities",
+      "missing_docstrings_public_api",
+      "hardcoded_secrets",
+      "datetime_now_in_ml",
+      "lvrfilter_not_applied",
+      "breaking_api_change",
+      "golden_dataset_regression",
+      "sql_injection",
+      "missing_authentication"
+    ],
+    "enforcementPhases": [
+      "security",
+      "coding_standards",
+      "data_quality",
+      "ml_pipeline",
+      "api_contract",
+      "performance",
+      "testing",
+      "qa_gate"
+    ]
+  },
+  "projectConstants": {
+    "PING_TO_SQM": 3.30579,
+    "WAN": 10000,
+    "QUALITY_GRADES": {
+      "A": {"min_n_eff": 30},
+      "B": {"min_n_eff": 15},
+      "C": {"min_n_eff": 5},
+      "D": {"min_n_eff": 0}
+    },
+    "SCOPE_WEIGHTS": {
+      "ML_ENSEMBLE": 0.25,
+      "COMMUNITY": 0.20,
+      "RADIUS_100M": 0.15,
+      "RADIUS_300M": 0.15,
+      "RADIUS_500M": 0.10,
+      "ROAD_SECTION": 0.15
+    }
   }
 }

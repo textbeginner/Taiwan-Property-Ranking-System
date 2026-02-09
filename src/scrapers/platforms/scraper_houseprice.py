@@ -11,11 +11,13 @@ URL Pattern:
 No significant anti-bot protection detected.
 """
 
+from __future__ import annotations
+
 import json
 import re
 import logging
 from datetime import datetime
-from typing import Optional, List, Dict, Any
+from typing import Optional, List, Dict, Any, TYPE_CHECKING
 from urllib.parse import urljoin, quote
 
 try:
@@ -29,6 +31,9 @@ try:
     BS4_AVAILABLE = True
 except ImportError:
     BS4_AVAILABLE = False
+
+if TYPE_CHECKING:
+    from bs4 import BeautifulSoup
 
 from ..base import (
     BaseScraper, RawListing, ScraperConfig, PLATFORM_RELIABILITY,

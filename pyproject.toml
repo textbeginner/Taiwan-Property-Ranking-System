@@ -283,8 +283,8 @@ filterwarnings = [
     "ignore::PendingDeprecationWarning",
 ]
 
-# Async mode
-asyncio_mode = "auto"
+# Async mode - requires pytest-asyncio>=0.21.0
+# asyncio_mode = "auto"  # Uncomment when pytest-asyncio is configured
 
 # =============================================================================
 # COVERAGE - Code Coverage
